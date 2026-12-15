@@ -111,6 +111,53 @@ def check_palette_and_bar_anchor(errors: list[str]) -> None:
                 errors.append(f"bar-anchor parity mismatch for {key}: palette.rs={got} palette.json={expected}")
 
 
+def check_single_ci_yml(path: Path, require_ignore_md: bool, errors: list[str]) -> None:
+    text = path.read_text()
+    for line in text.splitlines():
+        stripped = line.split("#", 1)[0].strip()
+        if stripped == "cancel-in-progress: true":
+            errors.append(
+                f"{path}: unconditional cancel-in-progress: true cancels main/master runs and turns badges red"
+            )
+
+    in_paths_ignore = False
+    paths_ignore_indent = 0
+    for lineno, line in enumerate(text.splitlines(), 1):
+        code = line.split("#", 1)[0]
+        if not code.strip():
+            continue
+        indent = len(code) - len(code.lstrip())
+        s = code.strip()
+        if s == "paths-ignore:":
+            in_paths_ignore = True
+            paths_ignore_indent = indent
+            continue
+        if in_paths_ignore:
+            if indent <= paths_ignore_indent and not s.startswith("-"):
+                in_paths_ignore = False
+            elif s.startswith("-") and "!" in s:
+                errors.append(f"{path}:{lineno}: negation pattern {s} inside paths-ignore (use paths: instead)")
+
+    if require_ignore_md and '"**.md"' not in text and '"!**.md"' not in text and "'**.md'" not in text and "'!**.md'" not in text:
+        errors.append(f"{path}: must ignore markdown edits (**.md in paths-ignore or !**.md in paths)")
+
+
+def check_ci_workflows(entries: list[dict], errors: list[str]) -> None:
+    brand_ci = ROOT / ".github" / "workflows" / "ci.yml"
+    if not brand_ci.is_file():
+        errors.append(f"Missing workflow: {brand_ci}")
+    else:
+        check_single_ci_yml(brand_ci, require_ignore_md=False, errors=errors)
+
+    for entry in entries:
+        slug = entry["slug"]
+        if slug in ("lamproom", "brand"):
+            continue
+        sibling_ci = ROOT.parent / slug / ".github" / "workflows" / "ci.yml"
+        if sibling_ci.is_file():
+            check_single_ci_yml(sibling_ci, require_ignore_md=True, errors=errors)
+
+
 def main() -> int:
     errors: list[str] = []
 
@@ -171,7 +218,7 @@ def main() -> int:
         if not ico.is_file() or ico.read_bytes()[:4] != b"\x00\x00\x01\x00":
             errors.append(f"Missing or invalid ICO: {ico}")
 
-    for ext in ("*.md", "*.svg", "*.py", "*.json", "*.css"):
+    for ext in ("*.md", "*.svg", "*.py", "*.json", "*.css", "*.yml"):
         for f in ROOT.rglob(ext):
             s = f.read_text()
             if "\u2014" in s or "\u2013" in s:
@@ -197,6 +244,7 @@ def main() -> int:
                 errors.append(f"Broken relative link in {doc_name}: {target}")
 
     check_palette_and_bar_anchor(errors)
+    check_ci_workflows(entries, errors)
 
     if errors:
         for err in errors:
