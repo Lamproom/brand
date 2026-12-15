@@ -1,0 +1,47 @@
+{
+  "org": "Lamproom",
+  "url": "https://github.com/Lamproom",
+  "colors": {
+    "dark": {
+      "well": "#15171a",
+      "ink": "#1b1d20",
+      "panel": "#1e2024",
+      "panelAlpha": 0.96,
+      "menu": "#1f2226",
+      "tile": "#2a2d32",
+      "tileHover": "#33373d",
+      "track": "#3a3e45",
+      "border": "#41464e",
+      "bezel": "#4c566a",
+      "hint": "#4b515b",
+      "idle": "#8a919c",
+      "dim": "#9ea6b2",
+      "fg": "#c5c8c6",
+      "snow": "#d8dee9",
+      "bright": "#eceeed"
+    },
+    "light": {
+      "paper": "#eceff4",
+      "panel": "#e5e9f0",
+      "line": "#d8dee9",
+      "lineStrong": "#c4ccd9",
+      "ink": "#2e3440",
+      "inkMuted": "#4c566a",
+      "inkFaint": "#5e677a"
+    },
+    "signal": {
+      "accent": "#88c0d0",
+      "frost": "#88c0d0",
+      "go": "#a3be8c",
+      "caution": "#ebcb8b",
+      "burn": "#d08770",
+      "stop": "#ea858e",
+      "markStop": "#bf616a",
+      "violet": "#b48ead"
+    }
+  },
+  "typography": {
+    "sans": "IBM Plex Sans",
+    "mono": "IBM Plex Mono"
+  }
+}

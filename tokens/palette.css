@@ -1,0 +1,39 @@
+/* Lamproom shared color and typography tokens (synced with bar-anchor/src/palette.rs) */
+:root {
+  --lr-well: #15171a;
+  --lr-ink: #1b1d20;
+  --lr-panel: #1e2024;
+  --lr-panel-rgba: rgba(30, 32, 36, 0.96);
+  --lr-menu: #1f2226;
+  --lr-tile: #2a2d32;
+  --lr-tile-hover: #33373d;
+  --lr-track: #3a3e45;
+  --lr-border: #41464e;
+  --lr-bezel: #4c566a;
+  --lr-hint: #4b515b;
+  --lr-idle: #8a919c;
+  --lr-dim: #9ea6b2;
+  --lr-fg: #c5c8c6;
+  --lr-snow: #d8dee9;
+  --lr-bright: #eceeed;
+
+  --lr-paper: #eceff4;
+  --lr-light-panel: #e5e9f0;
+  --lr-light-line: #d8dee9;
+  --lr-light-line-strong: #c4ccd9;
+  --lr-light-ink: #2e3440;
+  --lr-light-ink-muted: #4c566a;
+  --lr-light-ink-faint: #5e677a;
+
+  --lr-accent: #88c0d0;
+  --lr-frost: #88c0d0;
+  --lr-go: #a3be8c;
+  --lr-caution: #ebcb8b;
+  --lr-burn: #d08770;
+  --lr-stop: #ea858e;
+  --lr-mark-stop: #bf616a;
+  --lr-violet: #b48ead;
+
+  --lr-sans: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --lr-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
