@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <mask id="tannoy-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect x="0" y="0" width="128" height="128" fill="#000000"/>
+  <rect x="7" y="7" width="114" height="114" rx="28" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <rect x="20" y="54" width="18" height="20" rx="4" fill="#ffffff"/>
+  <path d="M36 59 C52 58 60 48 67 34 V94 C60 80 52 70 36 69 Z" fill="#ffffff"/>
+  <ellipse cx="67" cy="64" rx="5.5" ry="30" fill="#ffffff"/>
+  <path d="M83 51 Q91 64 83 77 M95 40 Q108 64 95 88" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" fill="#2e3440" mask="url(#tannoy-mask)"/>
+</svg>

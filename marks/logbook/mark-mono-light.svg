@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <mask id="logbook-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect x="0" y="0" width="128" height="128" fill="#000000"/>
+  <rect x="7" y="7" width="114" height="114" rx="28" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <rect x="50" y="24" width="28" height="48" rx="14" fill="#ffffff"/>
+  <path d="M36 60 A28 28 0 0 0 92 60 M64 88 V103 M49 103 H79" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" fill="#eceeed" mask="url(#logbook-mask)"/>
+</svg>

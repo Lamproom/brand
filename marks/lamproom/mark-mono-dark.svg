@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <mask id="lamproom-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect x="0" y="0" width="128" height="128" fill="#000000"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <path d="M 27 48 A 45 45 0 0 1 48 27" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 80 27 A 45 45 0 0 1 101 48" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 101 80 A 45 45 0 0 1 80 101" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <path d="M 48 101 A 45 45 0 0 1 27 80" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="64" cy="19" r="4" fill="#ffffff"/>
+  <circle cx="109" cy="64" r="4" fill="#ffffff"/>
+  <circle cx="64" cy="109" r="4" fill="#ffffff"/>
+  <circle cx="19" cy="64" r="4" fill="#ffffff"/>
+  <circle cx="64" cy="64" r="30" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.5"/>
+  <circle cx="64" cy="64" r="16" fill="#ffffff"/>
+  <circle cx="59" cy="59" r="4.5" fill="#000000"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" fill="#2e3440" mask="url(#lamproom-mask)"/>
+</svg>

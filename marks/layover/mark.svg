@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <mask id="layover-moon-cut">
+      <rect width="128" height="128" fill="#ffffff"/>
+      <circle cx="71" cy="41" r="25" fill="#000000"/>
+    </mask>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#1b1d20" stroke="#4c566a" stroke-width="4"/>
+  <circle cx="54" cy="53" r="27" fill="#88c0d0" mask="url(#layover-moon-cut)"/>
+  <path d="M22 98 H106 M93 98 V67" stroke="#4c566a" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="93" cy="61" r="8.5" fill="#ebcb8b"/>
+</svg>

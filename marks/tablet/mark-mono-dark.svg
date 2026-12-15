@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <mask id="tablet-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect x="0" y="0" width="128" height="128" fill="#000000"/>
+  <rect x="7" y="7" width="114" height="114" rx="28" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <path d="M27 97 V58 A37 37 0 0 1 101 58 V97" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round"/>
+  <path d="M21 97 H107" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="64" cy="70" r="18.5" fill="#ffffff"/>
+  <circle cx="64" cy="70" r="6.5" fill="#000000"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" fill="#2e3440" mask="url(#tablet-mask)"/>
+</svg>
