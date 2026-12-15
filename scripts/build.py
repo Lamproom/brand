@@ -578,10 +578,16 @@ def build_lockups(
             assert title_end <= 622.0, f"{slug} lockup title overflow: {title_end}"
             assert sub_end <= 622.0, f"{slug} lockup sub overflow: {sub_end}"
 
+            content_left = 10.0
+            content_right = max(title_end, sub_end)
+            content_w = content_right - content_left
+            dx = max(0.0, round((640.0 - content_w) / 2.0 - content_left, 2))
+            centered_group = f'  <g transform="translate({dx}, 0)">\n{mark_group}\n{title_paths}\n{sub_paths}\n  </g>'
+
             svg_out = LOCKUPS_DIR / f"{slug}-{theme}.svg"
             svg_out.write_text(
                 svg_wrap(
-                    f"{mark_group}\n{title_paths}\n{sub_paths}",
+                    centered_group,
                     defs=scoped_defs,
                     viewbox="0 0 640 120",
                     width=640,
