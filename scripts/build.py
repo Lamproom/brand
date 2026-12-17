@@ -378,6 +378,65 @@ def build_telegraph_parts(prefix: str = "telegraph", mono: bool = False) -> tupl
     return "", body
 
 
+def build_coupler_parts(prefix: str = "coupler", mono: bool = False) -> tuple[str, str]:
+    # Two linked couplings (frost passes over snow at the lower join) above three charge pips.
+    if not mono:
+        defs = f'    <clipPath id="{prefix}-join"><rect x="50" y="56" width="40" height="24"/></clipPath>'
+        body = "\n".join([
+            f"  {TILE_COLOR}",
+            '  <rect x="19" y="38" width="56" height="30" rx="15" fill="none" stroke="#88c0d0" stroke-width="9"/>',
+            '  <rect x="53" y="38" width="56" height="30" rx="15" fill="none" stroke="#d8dee9" stroke-width="9"/>',
+            f'  <rect x="19" y="38" width="56" height="30" rx="15" fill="none" stroke="#88c0d0" stroke-width="9" clip-path="url(#{prefix}-join)"/>',
+            '  <rect x="30" y="86" width="20" height="12" rx="5" fill="#a3be8c"/>',
+            '  <rect x="54" y="86" width="20" height="12" rx="5" fill="#a3be8c"/>',
+            '  <rect x="78" y="86" width="20" height="12" rx="5" fill="#4c566a"/>',
+        ])
+        return defs, body
+    body = "\n".join([
+        f"  {TILE_MONO}",
+        '  <rect x="19" y="38" width="56" height="30" rx="15" fill="none" stroke="#ffffff" stroke-width="9"/>',
+        '  <rect x="53" y="38" width="56" height="30" rx="15" fill="none" stroke="#ffffff" stroke-width="9"/>',
+        '  <rect x="30" y="86" width="20" height="12" rx="5" fill="#ffffff"/>',
+        '  <rect x="54" y="86" width="20" height="12" rx="5" fill="#ffffff"/>',
+        '  <rect x="78" y="86" width="20" height="12" rx="5" fill="#ffffff" opacity="0.4"/>',
+    ])
+    return "", body
+
+
+def build_points_parts(prefix: str = "points", mono: bool = False) -> tuple[str, str]:
+    # A set of points: a steel straight road, a frost diverging road and an amber points lamp.
+    def c(color: str) -> str:
+        return "#ffffff" if mono else color
+    steel = ' opacity="0.45"' if mono else ""
+    body = "\n".join([
+        f"  {TILE_MONO if mono else TILE_COLOR}",
+        f'  <path d="M36 52 V70" stroke="{c("#4c566a")}" stroke-width="4.5" stroke-linecap="round"{steel}/>',
+        f'  <circle cx="36" cy="40" r="10" fill="{c("#ebcb8b")}"/>',
+        f'  <path d="M20 88 H106" stroke="{c("#4c566a")}" stroke-width="10" stroke-linecap="round"{steel}/>',
+        f'  <path d="M20 88 H46 C68 88 76 46 106 44" fill="none" stroke="{c("#88c0d0")}" stroke-width="10" stroke-linecap="round"/>',
+        f'  <circle cx="106" cy="44" r="8" fill="{c("#88c0d0")}"/>',
+    ])
+    return "", body
+
+
+def build_lineside_parts(prefix: str = "lineside", mono: bool = False) -> tuple[str, str]:
+    # Viewfinder crop corners around an amber lamp above a frost rail.
+    def c(color: str) -> str:
+        return "#ffffff" if mono else color
+    body = "\n".join([
+        f"  {TILE_MONO if mono else TILE_COLOR}",
+        f'  <g fill="none" stroke="{c("#88c0d0")}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">',
+        '    <path d="M27 46 V31 Q27 27 31 27 H46"/>',
+        '    <path d="M82 27 H97 Q101 27 101 31 V46"/>',
+        '    <path d="M27 82 V97 Q27 101 31 101 H46"/>',
+        '    <path d="M101 82 V97 Q101 101 97 101 H82"/>',
+        '  </g>',
+        f'  <circle cx="64" cy="56" r="13" fill="{c("#ebcb8b")}"/>',
+        f'  <rect x="40" y="79" width="48" height="8" rx="4" fill="{c("#88c0d0")}"/>',
+    ])
+    return "", body
+
+
 BUILDERS = {
     "lamproom": build_lamproom_parts,
     "roundhouse": build_roundhouse_parts,
@@ -393,6 +452,9 @@ BUILDERS = {
     "tannoy": build_tannoy_parts,
     "bar-anchor": build_bar_anchor_parts,
     "telegraph": build_telegraph_parts,
+    "coupler": build_coupler_parts,
+    "points": build_points_parts,
+    "lineside": build_lineside_parts,
 }
 
 
@@ -666,7 +728,7 @@ def render_mini_bar(entry: dict) -> str:
     suite_colors = [
         "#a3be8c", "#ebcb8b", "#ebcb8b", "#88c0d0", "#88c0d0",
         "#bf616a", "#88c0d0", "#a3be8c", "#d08770", "#b48ead", "#88c0d0",
-        "#88c0d0",
+        "#88c0d0", "#a3be8c", "#88c0d0", "#88c0d0",
     ]
     idx = entry.get("lampIndex")
     slug = entry["slug"]
@@ -717,7 +779,7 @@ def build_headers_and_social(entries: list[dict], canonical_parts: dict[str, tup
     suite_app_slugs = [
         "roundhouse", "switchyard", "waybill", "credential-broker",
         "tablet", "logbook", "layover", "daypress",
-        "tender", "timetable", "tannoy", "bar-anchor", "telegraph",
+        "tender", "timetable", "tannoy", "bar-anchor", "telegraph", "coupler", "points", "lineside",
     ]
 
     for entry in entries:

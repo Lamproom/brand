@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <mask id="lineside-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect x="0" y="0" width="128" height="128" fill="#000000"/>
+  <rect x="7" y="7" width="114" height="114" rx="28" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 46 V31 Q27 27 31 27 H46"/>
+    <path d="M82 27 H97 Q101 27 101 31 V46"/>
+    <path d="M27 82 V97 Q27 101 31 101 H46"/>
+    <path d="M101 82 V97 Q101 101 97 101 H82"/>
+  </g>
+  <circle cx="64" cy="56" r="13" fill="#ffffff"/>
+  <rect x="40" y="79" width="48" height="8" rx="4" fill="#ffffff"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" fill="#eceeed" mask="url(#lineside-mask)"/>
+</svg>

@@ -226,6 +226,51 @@
       "bars": ["#88c0d0", "#ebcb8b", "#bf616a"],
       "glow": "#ebcb8b",
       "hasMark": true
+    },
+    {
+      "code": "LR-15",
+      "slug": "coupler",
+      "name": "Coupler",
+      "repo": "github.com/Lamproom/coupler",
+      "lockupSub": "DEVICES, BATTERIES & LIGHTS",
+      "headerSub": "Batteries, Bluetooth and key lights in one lamp.",
+      "socialSub": "Time left on every battery, pairing in the drawer, lights that follow the suite.",
+      "tech": "RUST · BLUEZ · UPOWER · WAYLAND",
+      "lampIndex": 12,
+      "lampColor": "#a3be8c",
+      "bars": ["#88c0d0", "#d8dee9", "#a3be8c"],
+      "glow": "#a3be8c",
+      "hasMark": true
+    },
+    {
+      "code": "LR-16",
+      "slug": "points",
+      "name": "Points",
+      "repo": "github.com/Lamproom/points",
+      "lockupSub": "AUDIO ROUTING LAMP",
+      "headerSub": "Where every sound goes, and a lamp that says when it's wrong.",
+      "socialSub": "One lamp for where sound goes. Rules route it; the lamp warns when it's wrong.",
+      "tech": "RUST · PIPEWIRE · WAYLAND",
+      "lampIndex": 13,
+      "lampColor": "#88c0d0",
+      "bars": ["#88c0d0", "#ebcb8b", "#4c566a"],
+      "glow": "#ebcb8b",
+      "hasMark": true
+    },
+    {
+      "code": "LR-17",
+      "slug": "lineside",
+      "name": "Lineside",
+      "repo": "github.com/Lamproom/lineside",
+      "lockupSub": "SCREENSHOTS & PICKER",
+      "headerSub": "Screenshots that remember what they were of, and hand off to agents.",
+      "socialSub": "Every still kept, searchable and ready for the agent that asked for it.",
+      "tech": "RUST · WAYLAND · PORTALS",
+      "lampIndex": 14,
+      "lampColor": "#88c0d0",
+      "bars": ["#88c0d0", "#ebcb8b"],
+      "glow": "#ebcb8b",
+      "hasMark": true
     }
   ]
 }

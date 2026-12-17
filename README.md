@@ -28,6 +28,9 @@ Everything is generated deterministically in Python and checked into `main` read
 | **Tannoy** | `LR-11` | [<img src="marks/tannoy/mark.svg" width="44" alt="Tannoy mark">](marks/tannoy/mark.svg) | [<img src="marks/tannoy/mark-mono-light.svg" width="44" alt="Tannoy mono light">](marks/tannoy/mark-mono-light.svg) | [<img src="marks/tannoy/mark-mono-dark.svg" width="44" alt="Tannoy mono dark">](marks/tannoy/mark-mono-dark.svg) | [<img src="marks/tannoy/avatar-512.png" width="44" alt="Tannoy avatar">](marks/tannoy/avatar-512.png) |
 | **Bar Anchor** | `LR-12` | [<img src="marks/bar-anchor/mark.svg" width="44" alt="Bar Anchor mark">](marks/bar-anchor/mark.svg) | [<img src="marks/bar-anchor/mark-mono-light.svg" width="44" alt="Bar Anchor mono light">](marks/bar-anchor/mark-mono-light.svg) | [<img src="marks/bar-anchor/mark-mono-dark.svg" width="44" alt="Bar Anchor mono dark">](marks/bar-anchor/mark-mono-dark.svg) | [<img src="marks/bar-anchor/avatar-512.png" width="44" alt="Bar Anchor avatar">](marks/bar-anchor/avatar-512.png) |
 | **Telegraph** | `LR-14` | [<img src="marks/telegraph/mark.svg" width="44" alt="Telegraph mark">](marks/telegraph/mark.svg) | [<img src="marks/telegraph/mark-mono-light.svg" width="44" alt="Telegraph mono light">](marks/telegraph/mark-mono-light.svg) | [<img src="marks/telegraph/mark-mono-dark.svg" width="44" alt="Telegraph mono dark">](marks/telegraph/mark-mono-dark.svg) | [<img src="marks/telegraph/avatar-512.png" width="44" alt="Telegraph avatar">](marks/telegraph/avatar-512.png) |
+| **Coupler** | `LR-15` | [<img src="marks/coupler/mark.svg" width="44" alt="Coupler mark">](marks/coupler/mark.svg) | [<img src="marks/coupler/mark-mono-light.svg" width="44" alt="Coupler mono light">](marks/coupler/mark-mono-light.svg) | [<img src="marks/coupler/mark-mono-dark.svg" width="44" alt="Coupler mono dark">](marks/coupler/mark-mono-dark.svg) | [<img src="marks/coupler/avatar-512.png" width="44" alt="Coupler avatar">](marks/coupler/avatar-512.png) |
+| **Points** | `LR-16` | [<img src="marks/points/mark.svg" width="44" alt="Points mark">](marks/points/mark.svg) | [<img src="marks/points/mark-mono-light.svg" width="44" alt="Points mono light">](marks/points/mark-mono-light.svg) | [<img src="marks/points/mark-mono-dark.svg" width="44" alt="Points mono dark">](marks/points/mark-mono-dark.svg) | [<img src="marks/points/avatar-512.png" width="44" alt="Points avatar">](marks/points/avatar-512.png) |
+| **Lineside** | `LR-17` | [<img src="marks/lineside/mark.svg" width="44" alt="Lineside mark">](marks/lineside/mark.svg) | [<img src="marks/lineside/mark-mono-light.svg" width="44" alt="Lineside mono light">](marks/lineside/mark-mono-light.svg) | [<img src="marks/lineside/mark-mono-dark.svg" width="44" alt="Lineside mono dark">](marks/lineside/mark-mono-dark.svg) | [<img src="marks/lineside/avatar-512.png" width="44" alt="Lineside avatar">](marks/lineside/avatar-512.png) |
 
 Each mark folder also includes transparent `icon-256.png`, `icon-64.png`, and multi-size `favicon.ico`.
 
@@ -51,6 +54,9 @@ All lockups in `lockups/` are `640x120` SVGs (plus `1280x240` transparent PNG ex
 | **Tannoy** (`LR-11`) | [<img src="lockups/tannoy-dark.svg" width="300" alt="Tannoy dark lockup">](lockups/tannoy-dark.svg) | [<img src="lockups/tannoy-light.svg" width="300" alt="Tannoy light lockup">](lockups/tannoy-light.svg) |
 | **Bar Anchor** (`LR-12`) | [<img src="lockups/bar-anchor-dark.svg" width="300" alt="Bar Anchor dark lockup">](lockups/bar-anchor-dark.svg) | [<img src="lockups/bar-anchor-light.svg" width="300" alt="Bar Anchor light lockup">](lockups/bar-anchor-light.svg) |
 | **Telegraph** (`LR-14`) | [<img src="lockups/telegraph-dark.svg" width="300" alt="Telegraph dark lockup">](lockups/telegraph-dark.svg) | [<img src="lockups/telegraph-light.svg" width="300" alt="Telegraph light lockup">](lockups/telegraph-light.svg) |
+| **Coupler** (`LR-15`) | [<img src="lockups/coupler-dark.svg" width="300" alt="Coupler dark lockup">](lockups/coupler-dark.svg) | [<img src="lockups/coupler-light.svg" width="300" alt="Coupler light lockup">](lockups/coupler-light.svg) |
+| **Points** (`LR-16`) | [<img src="lockups/points-dark.svg" width="300" alt="Points dark lockup">](lockups/points-dark.svg) | [<img src="lockups/points-light.svg" width="300" alt="Points light lockup">](lockups/points-light.svg) |
+| **Lineside** (`LR-17`) | [<img src="lockups/lineside-dark.svg" width="300" alt="Lineside dark lockup">](lockups/lineside-dark.svg) | [<img src="lockups/lineside-light.svg" width="300" alt="Lineside light lockup">](lockups/lineside-light.svg) |
 
 ## Social Preview Cards (`1280x640`)
 
@@ -65,7 +71,8 @@ GitHub's REST API does not expose social preview uploads. Upload each image manu
 | [<img src="social/daypress.png" width="380" alt="Daypress social card">](social/daypress.png)<br>[social/daypress.png](social/daypress.png) (`LR-08`) · [Settings](https://github.com/Lamproom/daypress/settings) | [<img src="social/tender.png" width="380" alt="Tender social card">](social/tender.png)<br>[social/tender.png](social/tender.png) (`LR-09`) · [Settings](https://github.com/Lamproom/tender/settings) |
 | [<img src="social/timetable.png" width="380" alt="Timetable social card">](social/timetable.png)<br>[social/timetable.png](social/timetable.png) (`LR-10`) · [Settings](https://github.com/Lamproom/timetable/settings) | [<img src="social/tannoy.png" width="380" alt="Tannoy social card">](social/tannoy.png)<br>[social/tannoy.png](social/tannoy.png) (`LR-11`) · [Settings](https://github.com/Lamproom/tannoy/settings) |
 | [<img src="social/bar-anchor.png" width="380" alt="Bar Anchor social card">](social/bar-anchor.png)<br>[social/bar-anchor.png](social/bar-anchor.png) (`LR-12`) · [Settings](https://github.com/Lamproom/bar-anchor/settings) | [<img src="social/brand.png" width="380" alt="Lamproom Brand social card">](social/brand.png)<br>[social/brand.png](social/brand.png) (`LR-13`) · [Settings](https://github.com/Lamproom/brand/settings) |
-| [<img src="social/telegraph.png" width="380" alt="Telegraph social card">](social/telegraph.png)<br>[social/telegraph.png](social/telegraph.png) (`LR-14`) · [Settings](https://github.com/Lamproom/telegraph/settings) | |
+| [<img src="social/telegraph.png" width="380" alt="Telegraph social card">](social/telegraph.png)<br>[social/telegraph.png](social/telegraph.png) (`LR-14`) · [Settings](https://github.com/Lamproom/telegraph/settings) | [<img src="social/coupler.png" width="380" alt="Coupler social card">](social/coupler.png)<br>[social/coupler.png](social/coupler.png) (`LR-15`) · [Settings](https://github.com/Lamproom/coupler/settings) |
+| [<img src="social/points.png" width="380" alt="Points social card">](social/points.png)<br>[social/points.png](social/points.png) (`LR-16`) · [Settings](https://github.com/Lamproom/points/settings) | [<img src="social/lineside.png" width="380" alt="Lineside social card">](social/lineside.png)<br>[social/lineside.png](social/lineside.png) (`LR-17`) · [Settings](https://github.com/Lamproom/lineside/settings) |
 
 ## Drop-In GitHub Templates
 
@@ -83,7 +90,7 @@ GitHub's REST API does not expose social preview uploads. Upload each image manu
 
 ### App README Compact Lockup (Above `docs/assets/hero.svg`)
 
-Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `credential-broker`, `tablet`, `logbook`, `layover`, `daypress`, `tender`, `timetable`, `tannoy`, and `telegraph`:
+Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `credential-broker`, `tablet`, `logbook`, `layover`, `daypress`, `tender`, `timetable`, `tannoy`, `telegraph`, `coupler`, `points`, and `lineside`:
 
 ```html
 <p align="center">
@@ -98,7 +105,7 @@ Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `cr
 ## Repository Contents
 
 - [BRAND.md](BRAND.md): brand guidelines, color parity rules, typography, and badge conventions.
-- [catalog.json](catalog.json): metadata and lamp index table for `LR-00` through `LR-14`.
+- [catalog.json](catalog.json): metadata and lamp index table for `LR-00` through `LR-17`.
 - [tokens/](tokens): shared `palette.json` and `palette.css` variables.
 - [fonts/](fonts): self-hosted `IBM Plex Sans` and `IBM Plex Mono` (`woff2`, SIL OFL 1.1).
 - [marks/](marks), [lockups/](lockups), [headers/](headers), [social/](social): generated vector and raster assets.
