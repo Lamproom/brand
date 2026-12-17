@@ -211,6 +211,21 @@
       "bars": ["#88c0d0", "#a3be8c", "#ebcb8b", "#bf616a", "#b48ead"],
       "glow": "#ebcb8b",
       "hasMark": false
+    },
+    {
+      "code": "LR-14",
+      "slug": "telegraph",
+      "name": "Telegraph",
+      "repo": "github.com/Lamproom/telegraph",
+      "lockupSub": "NOTIFICATION LAMP & DRAWER",
+      "headerSub": "Notifications in one lamp, with a drawer that remembers them.",
+      "socialSub": "One lamp for every notification. Click it and the last 30 days slide out.",
+      "tech": "RUST · D-BUS · WAYLAND",
+      "lampIndex": 11,
+      "lampColor": "#88c0d0",
+      "bars": ["#88c0d0", "#ebcb8b", "#bf616a"],
+      "glow": "#ebcb8b",
+      "hasMark": true
     }
   ]
 }

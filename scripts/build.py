@@ -362,6 +362,22 @@ def build_bar_anchor_parts(prefix: str = "bar-anchor", mono: bool = False) -> tu
     return "", body
 
 
+def build_telegraph_parts(prefix: str = "telegraph", mono: bool = False) -> tuple[str, str]:
+    # Telegraph key: frost base, pivot, lever and knob, under an amber dot-dash-dot.
+    shapes = [
+        ('<circle cx="31" cy="37" r="6.5" fill="{m}"/>', "#ebcb8b"),
+        ('<rect x="45" y="30.5" width="28" height="13" rx="6.5" fill="{m}"/>', "#ebcb8b"),
+        ('<circle cx="87" cy="37" r="6.5" fill="{m}"/>', "#ebcb8b"),
+        ('<rect x="20" y="86" width="88" height="15" rx="6" fill="{m}"/>', "#88c0d0"),
+        ('<circle cx="42" cy="79" r="8" fill="{m}"/>', "#88c0d0"),
+        ('<path d="M42 79 L88 64" fill="none" stroke="{m}" stroke-width="9" stroke-linecap="round"/>', "#88c0d0"),
+        ('<ellipse cx="94" cy="61" rx="13" ry="8.5" fill="{m}"/>', "#88c0d0"),
+    ]
+    tile = TILE_MONO if mono else TILE_COLOR
+    body = "\n".join([f"  {tile}"] + [f"  {t.format(m='#ffffff' if mono else c)}" for t, c in shapes])
+    return "", body
+
+
 BUILDERS = {
     "lamproom": build_lamproom_parts,
     "roundhouse": build_roundhouse_parts,
@@ -376,6 +392,7 @@ BUILDERS = {
     "timetable": build_timetable_parts,
     "tannoy": build_tannoy_parts,
     "bar-anchor": build_bar_anchor_parts,
+    "telegraph": build_telegraph_parts,
 }
 
 
@@ -649,11 +666,12 @@ def render_mini_bar(entry: dict) -> str:
     suite_colors = [
         "#a3be8c", "#ebcb8b", "#ebcb8b", "#88c0d0", "#88c0d0",
         "#bf616a", "#88c0d0", "#a3be8c", "#d08770", "#b48ead", "#88c0d0",
+        "#88c0d0",
     ]
     idx = entry.get("lampIndex")
     slug = entry["slug"]
     dots: list[str] = []
-    for i in range(11):
+    for i in range(len(suite_colors)):
         if idx is None and slug in ("lamproom", "brand"):
             c = suite_colors[i]
             dots.append(f'<span class="dot" style="background:{c};box-shadow:0 0 10px {hex_to_rgba(c, 0.45)}"></span>')
@@ -699,7 +717,7 @@ def build_headers_and_social(entries: list[dict], canonical_parts: dict[str, tup
     suite_app_slugs = [
         "roundhouse", "switchyard", "waybill", "credential-broker",
         "tablet", "logbook", "layover", "daypress",
-        "tender", "timetable", "tannoy", "bar-anchor",
+        "tender", "timetable", "tannoy", "bar-anchor", "telegraph",
     ]
 
     for entry in entries:

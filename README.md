@@ -27,6 +27,7 @@ Everything is generated deterministically in Python and checked into `main` read
 | **Timetable** | `LR-10` | [<img src="marks/timetable/mark.svg" width="44" alt="Timetable mark">](marks/timetable/mark.svg) | [<img src="marks/timetable/mark-mono-light.svg" width="44" alt="Timetable mono light">](marks/timetable/mark-mono-light.svg) | [<img src="marks/timetable/mark-mono-dark.svg" width="44" alt="Timetable mono dark">](marks/timetable/mark-mono-dark.svg) | [<img src="marks/timetable/avatar-512.png" width="44" alt="Timetable avatar">](marks/timetable/avatar-512.png) |
 | **Tannoy** | `LR-11` | [<img src="marks/tannoy/mark.svg" width="44" alt="Tannoy mark">](marks/tannoy/mark.svg) | [<img src="marks/tannoy/mark-mono-light.svg" width="44" alt="Tannoy mono light">](marks/tannoy/mark-mono-light.svg) | [<img src="marks/tannoy/mark-mono-dark.svg" width="44" alt="Tannoy mono dark">](marks/tannoy/mark-mono-dark.svg) | [<img src="marks/tannoy/avatar-512.png" width="44" alt="Tannoy avatar">](marks/tannoy/avatar-512.png) |
 | **Bar Anchor** | `LR-12` | [<img src="marks/bar-anchor/mark.svg" width="44" alt="Bar Anchor mark">](marks/bar-anchor/mark.svg) | [<img src="marks/bar-anchor/mark-mono-light.svg" width="44" alt="Bar Anchor mono light">](marks/bar-anchor/mark-mono-light.svg) | [<img src="marks/bar-anchor/mark-mono-dark.svg" width="44" alt="Bar Anchor mono dark">](marks/bar-anchor/mark-mono-dark.svg) | [<img src="marks/bar-anchor/avatar-512.png" width="44" alt="Bar Anchor avatar">](marks/bar-anchor/avatar-512.png) |
+| **Telegraph** | `LR-14` | [<img src="marks/telegraph/mark.svg" width="44" alt="Telegraph mark">](marks/telegraph/mark.svg) | [<img src="marks/telegraph/mark-mono-light.svg" width="44" alt="Telegraph mono light">](marks/telegraph/mark-mono-light.svg) | [<img src="marks/telegraph/mark-mono-dark.svg" width="44" alt="Telegraph mono dark">](marks/telegraph/mark-mono-dark.svg) | [<img src="marks/telegraph/avatar-512.png" width="44" alt="Telegraph avatar">](marks/telegraph/avatar-512.png) |
 
 Each mark folder also includes transparent `icon-256.png`, `icon-64.png`, and multi-size `favicon.ico`.
 
@@ -49,6 +50,7 @@ All lockups in `lockups/` are `640x120` SVGs (plus `1280x240` transparent PNG ex
 | **Timetable** (`LR-10`) | [<img src="lockups/timetable-dark.svg" width="300" alt="Timetable dark lockup">](lockups/timetable-dark.svg) | [<img src="lockups/timetable-light.svg" width="300" alt="Timetable light lockup">](lockups/timetable-light.svg) |
 | **Tannoy** (`LR-11`) | [<img src="lockups/tannoy-dark.svg" width="300" alt="Tannoy dark lockup">](lockups/tannoy-dark.svg) | [<img src="lockups/tannoy-light.svg" width="300" alt="Tannoy light lockup">](lockups/tannoy-light.svg) |
 | **Bar Anchor** (`LR-12`) | [<img src="lockups/bar-anchor-dark.svg" width="300" alt="Bar Anchor dark lockup">](lockups/bar-anchor-dark.svg) | [<img src="lockups/bar-anchor-light.svg" width="300" alt="Bar Anchor light lockup">](lockups/bar-anchor-light.svg) |
+| **Telegraph** (`LR-14`) | [<img src="lockups/telegraph-dark.svg" width="300" alt="Telegraph dark lockup">](lockups/telegraph-dark.svg) | [<img src="lockups/telegraph-light.svg" width="300" alt="Telegraph light lockup">](lockups/telegraph-light.svg) |
 
 ## Social Preview Cards (`1280x640`)
 
@@ -63,6 +65,7 @@ GitHub's REST API does not expose social preview uploads. Upload each image manu
 | [<img src="social/daypress.png" width="380" alt="Daypress social card">](social/daypress.png)<br>[social/daypress.png](social/daypress.png) (`LR-08`) · [Settings](https://github.com/Lamproom/daypress/settings) | [<img src="social/tender.png" width="380" alt="Tender social card">](social/tender.png)<br>[social/tender.png](social/tender.png) (`LR-09`) · [Settings](https://github.com/Lamproom/tender/settings) |
 | [<img src="social/timetable.png" width="380" alt="Timetable social card">](social/timetable.png)<br>[social/timetable.png](social/timetable.png) (`LR-10`) · [Settings](https://github.com/Lamproom/timetable/settings) | [<img src="social/tannoy.png" width="380" alt="Tannoy social card">](social/tannoy.png)<br>[social/tannoy.png](social/tannoy.png) (`LR-11`) · [Settings](https://github.com/Lamproom/tannoy/settings) |
 | [<img src="social/bar-anchor.png" width="380" alt="Bar Anchor social card">](social/bar-anchor.png)<br>[social/bar-anchor.png](social/bar-anchor.png) (`LR-12`) · [Settings](https://github.com/Lamproom/bar-anchor/settings) | [<img src="social/brand.png" width="380" alt="Lamproom Brand social card">](social/brand.png)<br>[social/brand.png](social/brand.png) (`LR-13`) · [Settings](https://github.com/Lamproom/brand/settings) |
+| [<img src="social/telegraph.png" width="380" alt="Telegraph social card">](social/telegraph.png)<br>[social/telegraph.png](social/telegraph.png) (`LR-14`) · [Settings](https://github.com/Lamproom/telegraph/settings) | |
 
 ## Drop-In GitHub Templates
 
@@ -80,7 +83,7 @@ GitHub's REST API does not expose social preview uploads. Upload each image manu
 
 ### App README Compact Lockup (Above `docs/assets/hero.svg`)
 
-Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `credential-broker`, `tablet`, `logbook`, `layover`, `daypress`, `tender`, `timetable`, and `tannoy`:
+Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `credential-broker`, `tablet`, `logbook`, `layover`, `daypress`, `tender`, `timetable`, `tannoy`, and `telegraph`:
 
 ```html
 <p align="center">
@@ -95,7 +98,7 @@ Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `cr
 ## Repository Contents
 
 - [BRAND.md](BRAND.md): brand guidelines, color parity rules, typography, and badge conventions.
-- [catalog.json](catalog.json): metadata and lamp index table for `LR-00` through `LR-13`.
+- [catalog.json](catalog.json): metadata and lamp index table for `LR-00` through `LR-14`.
 - [tokens/](tokens): shared `palette.json` and `palette.css` variables.
 - [fonts/](fonts): self-hosted `IBM Plex Sans` and `IBM Plex Mono` (`woff2`, SIL OFL 1.1).
 - [marks/](marks), [lockups/](lockups), [headers/](headers), [social/](social): generated vector and raster assets.
