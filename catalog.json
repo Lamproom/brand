@@ -271,6 +271,21 @@
       "bars": ["#88c0d0", "#ebcb8b"],
       "glow": "#ebcb8b",
       "hasMark": true
+    },
+    {
+      "code": "LR-18",
+      "slug": "concourse",
+      "name": "Concourse",
+      "repo": "github.com/Lamproom/concourse",
+      "lockupSub": "LAUNCHER & CLIPBOARD LAMP",
+      "headerSub": "One box for apps, binds, tasks, repos, files and the clipboard.",
+      "socialSub": "One box for everything on the desk. Super+D, a few letters, Enter.",
+      "tech": "RUST · GTK4 · HYPRLAND",
+      "lampIndex": 15,
+      "lampColor": "#a3be8c",
+      "bars": ["#88c0d0", "#ebcb8b", "#d8dee9"],
+      "glow": "#ebcb8b",
+      "hasMark": true
     }
   ]
 }

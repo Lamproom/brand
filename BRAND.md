@@ -1,6 +1,6 @@
 # Lamproom Brand Guide
 
-**Lamproom** (`LR-00`) is the suite of Arch + Hyprland bar lamps, Layer-Shell drawers, and companion tools hosted at `github.com/Lamproom`. Every app places one quiet indicator lamp in your bar and opens a matching drawer out of that icon when clicked. `Lamproom/brand` (`LR-13`) holds the canonical marks, pure-path lockups, README headers, social preview cards, color tokens, and self-hosted fonts so all 18 repositories share one visual system.
+**Lamproom** (`LR-00`) is the suite of Arch + Hyprland bar lamps, Layer-Shell drawers, and companion tools hosted at `github.com/Lamproom`. Every app places one quiet indicator lamp in your bar and opens a matching drawer out of that icon when clicked. `Lamproom/brand` (`LR-13`) holds the canonical marks, pure-path lockups, README headers, social preview cards, color tokens, and self-hosted fonts so all 19 repositories share one visual system.
 
 The aesthetic comes from railway signal lamps and Waybar status pills on a dark Nord workbench: `#15171a` well ground, `#1b1d20` pill housings, `#4c566a` steel bezels, and crisp WCAG-tested signal colors (`#88c0d0` frost, `#a3be8c` go, `#ebcb8b` caution, `#d08770` burn, `#bf616a` / `#ea858e` stop, and `#b48ead` violet).
 
@@ -27,6 +27,7 @@ The organization uses the circular **Fresnel Bullseye** emblem (`LR-00`). Each p
 | `LR-15` | Coupler | `coupler` | [marks/coupler/mark.svg](marks/coupler/mark.svg) | Linked couplings: frost and snow over green charge pips |
 | `LR-16` | Points | `points` | [marks/points/mark.svg](marks/points/mark.svg) | Set of points: frost diverging road, steel straight and amber lamp |
 | `LR-17` | Lineside | `lineside` | [marks/lineside/mark.svg](marks/lineside/mark.svg) | Viewfinder: frost crop corners, amber lamp and frost rail |
+| `LR-18` | Concourse | `concourse` | [marks/concourse/mark.svg](marks/concourse/mark.svg) | Station hall: frost roof, amber lamp and three snow roads running in |
 
 Each folder under [marks/](marks) contains:
 
@@ -67,13 +68,13 @@ Tokens live in [tokens/palette.json](tokens/palette.json) and [tokens/palette.cs
 Two self-hosted SIL OFL 1.1 families live in [fonts/](fonts):
 
 - **IBM Plex Sans** (`400`, `400 italic`, `500`, `600`): titles, wordmarks, and UI descriptions.
-- **IBM Plex Mono** (`400`): catalog tags (`LR-00` through `LR-17`), repo paths, and telemetry metadata.
+- **IBM Plex Mono** (`400`): catalog tags (`LR-00` through `LR-18`), repo paths, and telemetry metadata.
 
 Local Arch configs use PragmataPro, which is proprietary and must not be committed to public repos.
 
 ## README & Desktop Conventions
 
-- **App READMEs (`LR-01`..`LR-11`, `LR-14`..`LR-17`):** Keep each app's animated `docs/assets/hero.svg` directly below a compact centered `<picture>` wordmark lockup (`lockups/<slug>-{dark,light}.svg`, height `48`) so the animated Waybar demo stays above the fold.
+- **App READMEs (`LR-01`..`LR-11`, `LR-14`..`LR-18`):** Keep each app's animated `docs/assets/hero.svg` directly below a compact centered `<picture>` wordmark lockup (`lockups/<slug>-{dark,light}.svg`, height `48`) so the animated Waybar demo stays above the fold.
 - **Suite & library READMEs (`.github`, `bar-anchor`, `brand`):** Use full-width `1200x280` `headers/<slug>-{dark,light}.png` `<picture>` banners.
 - **Standard `shields.io` badge colors:** CI workflow badge, Release (`88c0d0`), AUR `lamproom-<slug>-bin` (`88c0d0`), pre-1.0 status (`ebcb8b`), Platforms (`a3be8c`), and MIT License (`b48ead`).
 - **AUR & Desktop `.desktop` icons:** Install `marks/<slug>/mark.svg` to `/usr/share/icons/hicolor/scalable/apps/lamproom-<slug>.svg` alongside `icon-256.png` / `icon-64.png`, and `favicon.ico` for Windows/tray builds.

@@ -437,6 +437,19 @@ def build_lineside_parts(prefix: str = "lineside", mono: bool = False) -> tuple[
     return "", body
 
 
+def build_concourse_parts(prefix: str = "concourse", mono: bool = False) -> tuple[str, str]:
+    # A station hall: a frost roof arch over an amber lamp, with three platform roads running in.
+    def c(color: str) -> str:
+        return "#ffffff" if mono else color
+    body = "\n".join([
+        f"  {TILE_MONO if mono else TILE_COLOR}",
+        f'  <path d="M22 60 A42 42 0 0 1 106 60" fill="none" stroke="{c("#88c0d0")}" stroke-width="10" stroke-linecap="round"/>',
+        f'  <circle cx="64" cy="58" r="11" fill="{c("#ebcb8b")}"/>',
+        f'  <path d="M50 78 L30 102 M64 82 V102 M78 78 L98 102" fill="none" stroke="{c("#d8dee9")}" stroke-width="9" stroke-linecap="round"/>',
+    ])
+    return "", body
+
+
 BUILDERS = {
     "lamproom": build_lamproom_parts,
     "roundhouse": build_roundhouse_parts,
@@ -455,6 +468,7 @@ BUILDERS = {
     "coupler": build_coupler_parts,
     "points": build_points_parts,
     "lineside": build_lineside_parts,
+    "concourse": build_concourse_parts,
 }
 
 
@@ -728,7 +742,7 @@ def render_mini_bar(entry: dict) -> str:
     suite_colors = [
         "#a3be8c", "#ebcb8b", "#ebcb8b", "#88c0d0", "#88c0d0",
         "#bf616a", "#88c0d0", "#a3be8c", "#d08770", "#b48ead", "#88c0d0",
-        "#88c0d0", "#a3be8c", "#88c0d0", "#88c0d0",
+        "#88c0d0", "#a3be8c", "#88c0d0", "#88c0d0", "#a3be8c",
     ]
     idx = entry.get("lampIndex")
     slug = entry["slug"]
@@ -777,9 +791,10 @@ def build_headers_and_social(entries: list[dict], canonical_parts: dict[str, tup
     }
 
     suite_app_slugs = [
-        "roundhouse", "switchyard", "waybill", "credential-broker",
+        "lamproom", "roundhouse", "switchyard", "waybill", "credential-broker",
         "tablet", "logbook", "layover", "daypress",
         "tender", "timetable", "tannoy", "bar-anchor", "telegraph", "coupler", "points", "lineside",
+        "concourse",
     ]
 
     for entry in entries:
@@ -907,7 +922,7 @@ html, body {{
         if slug == "brand":
             soc_visual = (
                 '<div class="suite-wall">'
-                + "".join(inline_mark(s, canonical_parts, f"soc-brand-{i}", 94) for i, s in enumerate(suite_app_slugs))
+                + "".join(inline_mark(s, canonical_parts, f"soc-brand-{i}", 80) for i, s in enumerate(suite_app_slugs))
                 + "</div>"
             )
         else:
@@ -1049,8 +1064,8 @@ html, body {{
 }}
 .suite-wall {{
   display: grid;
-  grid-template-columns: repeat(4, 94px);
-  gap: 14px;
+  grid-template-columns: repeat(5, 80px);
+  gap: 13px;
 }}
 </style></head>
 <body>

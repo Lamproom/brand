@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <mask id="concourse-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect x="0" y="0" width="128" height="128" fill="#000000"/>
+  <rect x="7" y="7" width="114" height="114" rx="28" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <path d="M22 60 A42 42 0 0 1 106 60" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="64" cy="58" r="11" fill="#ffffff"/>
+  <path d="M50 78 L30 102 M64 82 V102 M78 78 L98 102" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" fill="#2e3440" mask="url(#concourse-mask)"/>
+</svg>
