@@ -3,9 +3,10 @@
     <mask id="concourse-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
       <rect x="0" y="0" width="128" height="128" fill="#000000"/>
   <rect x="7" y="7" width="114" height="114" rx="28" fill="none" stroke="#ffffff" stroke-width="6"/>
-  <path d="M22 60 A42 42 0 0 1 106 60" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
-  <circle cx="64" cy="58" r="11" fill="#ffffff"/>
-  <path d="M50 78 L30 102 M64 82 V102 M78 78 L98 102" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <path d="M16 56 A48 36 0 0 1 112 56 Z" fill="#ffffff"/>
+  <path d="M16 104 V76 A12 12 0 0 1 40 76 V104 Z" fill="#ffffff"/>
+  <path d="M48 104 V80 A16 16 0 0 1 80 80 V104 Z" fill="#ffffff"/>
+  <path d="M88 104 V76 A12 12 0 0 1 112 76 V104 Z" fill="#ffffff"/>
     </mask>
   </defs>
   <rect x="0" y="0" width="128" height="128" fill="#2e3440" mask="url(#concourse-mask)"/>

@@ -283,7 +283,7 @@
       "tech": "RUST · GTK4 · HYPRLAND",
       "lampIndex": 15,
       "lampColor": "#a3be8c",
-      "bars": ["#88c0d0", "#ebcb8b", "#d8dee9"],
+      "bars": ["#88c0d0", "#ebcb8b", "#b48ead"],
       "glow": "#ebcb8b",
       "hasMark": true
     }

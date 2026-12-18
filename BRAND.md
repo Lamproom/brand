@@ -27,7 +27,7 @@ The organization uses the circular **Fresnel Bullseye** emblem (`LR-00`). Each p
 | `LR-15` | Coupler | `coupler` | [marks/coupler/mark.svg](marks/coupler/mark.svg) | Linked couplings: frost and snow over green charge pips |
 | `LR-16` | Points | `points` | [marks/points/mark.svg](marks/points/mark.svg) | Set of points: frost diverging road, steel straight and amber lamp |
 | `LR-17` | Lineside | `lineside` | [marks/lineside/mark.svg](marks/lineside/mark.svg) | Viewfinder: frost crop corners, amber lamp and frost rail |
-| `LR-18` | Concourse | `concourse` | [marks/concourse/mark.svg](marks/concourse/mark.svg) | Station hall: frost roof, amber lamp and three snow roads running in |
+| `LR-18` | Concourse | `concourse` | [marks/concourse/mark.svg](marks/concourse/mark.svg) | Station hall: solid snow roof over three doorways in frost, amber and violet |
 
 Each folder under [marks/](marks) contains:
 

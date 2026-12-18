@@ -438,14 +438,16 @@ def build_lineside_parts(prefix: str = "lineside", mono: bool = False) -> tuple[
 
 
 def build_concourse_parts(prefix: str = "concourse", mono: bool = False) -> tuple[str, str]:
-    # A station hall: a frost roof arch over an amber lamp, with three platform roads running in.
+    # A station hall: a solid snow roof over three doorways, each in its own color. The gaps and
+    # feet sit on multiples of 8, so they land on whole pixels at 16px.
     def c(color: str) -> str:
         return "#ffffff" if mono else color
     body = "\n".join([
         f"  {TILE_MONO if mono else TILE_COLOR}",
-        f'  <path d="M22 60 A42 42 0 0 1 106 60" fill="none" stroke="{c("#88c0d0")}" stroke-width="10" stroke-linecap="round"/>',
-        f'  <circle cx="64" cy="58" r="11" fill="{c("#ebcb8b")}"/>',
-        f'  <path d="M50 78 L30 102 M64 82 V102 M78 78 L98 102" fill="none" stroke="{c("#d8dee9")}" stroke-width="9" stroke-linecap="round"/>',
+        f'  <path d="M16 56 A48 36 0 0 1 112 56 Z" fill="{c("#d8dee9")}"/>',
+        f'  <path d="M16 104 V76 A12 12 0 0 1 40 76 V104 Z" fill="{c("#88c0d0")}"/>',
+        f'  <path d="M48 104 V80 A16 16 0 0 1 80 80 V104 Z" fill="{c("#ebcb8b")}"/>',
+        f'  <path d="M88 104 V76 A12 12 0 0 1 112 76 V104 Z" fill="{c("#b48ead")}"/>',
     ])
     return "", body
 
