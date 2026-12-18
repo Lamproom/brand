@@ -234,7 +234,7 @@
       "repo": "github.com/Lamproom/coupler",
       "lockupSub": "DEVICES, BATTERIES & LIGHTS",
       "headerSub": "Batteries, Bluetooth and key lights in one lamp.",
-      "socialSub": "Time left on every battery, pairing in the drawer, lights that follow the suite.",
+      "socialSub": "The battery that runs out first, Bluetooth devices and key lights, in one drawer.",
       "tech": "RUST · BLUEZ · UPOWER · WAYLAND",
       "lampIndex": 12,
       "lampColor": "#a3be8c",
