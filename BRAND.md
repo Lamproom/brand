@@ -2,7 +2,7 @@
 
 **Lamproom** (`LR-00`) is the suite of Arch + Hyprland bar lamps, Layer-Shell drawers, and companion tools hosted at `github.com/Lamproom`. Every app places one quiet indicator lamp in your bar and opens a matching drawer out of that icon when clicked. `Lamproom/brand` (`LR-13`) holds the canonical marks, pure-path lockups, README headers, social preview cards, color tokens, and self-hosted fonts so all 19 repositories share one visual system.
 
-The aesthetic comes from railway signal lamps and Waybar status pills on a dark Nord workbench: `#15171a` well ground, `#1b1d20` pill housings, `#4c566a` steel bezels, and crisp WCAG-tested signal colors (`#88c0d0` frost, `#a3be8c` go, `#ebcb8b` caution, `#d08770` burn, `#bf616a` / `#ea858e` stop, and `#b48ead` violet).
+The aesthetic comes from railway signal lamps and frosted bar pills on a dark Nord workbench: `#15171a` well ground, `#1b1d20` pill housings, `#4c566a` steel bezels, and crisp WCAG-tested signal colors (`#88c0d0` frost, `#a3be8c` go, `#ebcb8b` caution, `#d08770` burn, `#bf616a` / `#ea858e` stop, and `#b48ead` violet).
 
 ## Marks and Clear Space
 
@@ -40,7 +40,7 @@ Each folder under [marks/](marks) contains:
 Placement rules:
 - Keep at least one quarter of the mark's width as clear space on every side.
 - Never stretch, tilt, drop-shadow, or substitute `<text>` elements into [lockups/](lockups); every lockup outlines glyphs to `<path>`.
-- For `credential-broker`, keep `Credential Broker` as the repository/CLI name and `Signal Box` as the Waybar lamp/drawer name, noting both on first mention.
+- For `credential-broker`, keep `Credential Broker` as the repository/CLI name and `Signal Box` as the bar lamp/drawer name, noting both on first mention.
 
 ## Color Tokens
 
@@ -75,7 +75,7 @@ Local Arch configs use PragmataPro, which is proprietary and must not be committ
 
 ## README & Desktop Conventions
 
-- **App READMEs (`LR-01`..`LR-11`, `LR-14`..`LR-19`):** Keep each app's animated `docs/assets/hero.svg` directly below a compact centered `<picture>` wordmark lockup (`lockups/<slug>-{dark,light}.svg`, height `48`) so the animated Waybar demo stays above the fold.
+- **App READMEs (`LR-01`..`LR-11`, `LR-14`..`LR-19`):** Keep each app's animated `docs/assets/hero.svg` directly below a compact centered `<picture>` wordmark lockup (`lockups/<slug>-{dark,light}.svg`, height `48`) so the animated bar demo stays above the fold.
 - **Suite & library READMEs (`.github`, `bar-anchor`, `brand`):** Use full-width `1200x280` `headers/<slug>-{dark,light}.png` `<picture>` banners.
 - **Standard `shields.io` badge colors:** CI workflow badge, Release (`88c0d0`), AUR `lamproom-<slug>-bin` (`88c0d0`), pre-1.0 status (`ebcb8b`), Platforms (`a3be8c`), and MIT License (`b48ead`).
 - **AUR & Desktop `.desktop` icons:** Install `marks/<slug>/mark.svg` to `/usr/share/icons/hicolor/scalable/apps/lamproom-<slug>.svg` alongside `icon-256.png` / `icon-64.png`, and `favicon.ico` for Windows/tray builds.
