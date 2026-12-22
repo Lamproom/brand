@@ -33,6 +33,7 @@ Everything is generated deterministically in Python and checked into `main` read
 | **Lineside** | `LR-17` | [<img src="marks/lineside/mark.svg" width="44" alt="Lineside mark">](marks/lineside/mark.svg) | [<img src="marks/lineside/mark-mono-light.svg" width="44" alt="Lineside mono light">](marks/lineside/mark-mono-light.svg) | [<img src="marks/lineside/mark-mono-dark.svg" width="44" alt="Lineside mono dark">](marks/lineside/mark-mono-dark.svg) | [<img src="marks/lineside/avatar-512.png" width="44" alt="Lineside avatar">](marks/lineside/avatar-512.png) |
 | **Concourse** | `LR-18` | [<img src="marks/concourse/mark.svg" width="44" alt="Concourse mark">](marks/concourse/mark.svg) | [<img src="marks/concourse/mark-mono-light.svg" width="44" alt="Concourse mono light">](marks/concourse/mark-mono-light.svg) | [<img src="marks/concourse/mark-mono-dark.svg" width="44" alt="Concourse mono dark">](marks/concourse/mark-mono-dark.svg) | [<img src="marks/concourse/avatar-512.png" width="44" alt="Concourse avatar">](marks/concourse/avatar-512.png) |
 | **Gantry** | `LR-19` | [<img src="marks/gantry/mark.svg" width="44" alt="Gantry mark">](marks/gantry/mark.svg) | [<img src="marks/gantry/mark-mono-light.svg" width="44" alt="Gantry mono light">](marks/gantry/mark-mono-light.svg) | [<img src="marks/gantry/mark-mono-dark.svg" width="44" alt="Gantry mono dark">](marks/gantry/mark-mono-dark.svg) | [<img src="marks/gantry/avatar-512.png" width="44" alt="Gantry avatar">](marks/gantry/avatar-512.png) |
+| **Depot** | `LR-20` | [<img src="marks/depot/mark.svg" width="44" alt="Depot mark">](marks/depot/mark.svg) | [<img src="marks/depot/mark-mono-light.svg" width="44" alt="Depot mono light">](marks/depot/mark-mono-light.svg) | [<img src="marks/depot/mark-mono-dark.svg" width="44" alt="Depot mono dark">](marks/depot/mark-mono-dark.svg) | [<img src="marks/depot/avatar-512.png" width="44" alt="Depot avatar">](marks/depot/avatar-512.png) |
 
 Each mark folder also includes transparent `icon-256.png`, `icon-64.png`, and multi-size `favicon.ico`.
 
@@ -61,6 +62,7 @@ All lockups in `lockups/` are `640x120` SVGs (plus `1280x240` transparent PNG ex
 | **Lineside** (`LR-17`) | [<img src="lockups/lineside-dark.svg" width="300" alt="Lineside dark lockup">](lockups/lineside-dark.svg) | [<img src="lockups/lineside-light.svg" width="300" alt="Lineside light lockup">](lockups/lineside-light.svg) |
 | **Concourse** (`LR-18`) | [<img src="lockups/concourse-dark.svg" width="300" alt="Concourse dark lockup">](lockups/concourse-dark.svg) | [<img src="lockups/concourse-light.svg" width="300" alt="Concourse light lockup">](lockups/concourse-light.svg) |
 | **Gantry** (`LR-19`) | [<img src="lockups/gantry-dark.svg" width="300" alt="Gantry dark lockup">](lockups/gantry-dark.svg) | [<img src="lockups/gantry-light.svg" width="300" alt="Gantry light lockup">](lockups/gantry-light.svg) |
+| **Depot** (`LR-20`) | [<img src="lockups/depot-dark.svg" width="300" alt="Depot dark lockup">](lockups/depot-dark.svg) | [<img src="lockups/depot-light.svg" width="300" alt="Depot light lockup">](lockups/depot-light.svg) |
 
 ## Social Preview Cards (`1280x640`)
 
@@ -78,6 +80,7 @@ GitHub's REST API does not expose social preview uploads. Upload each image manu
 | [<img src="social/telegraph.png" width="380" alt="Telegraph social card">](social/telegraph.png)<br>[social/telegraph.png](social/telegraph.png) (`LR-14`) · [Settings](https://github.com/Lamproom/telegraph/settings) | [<img src="social/coupler.png" width="380" alt="Coupler social card">](social/coupler.png)<br>[social/coupler.png](social/coupler.png) (`LR-15`) · [Settings](https://github.com/Lamproom/coupler/settings) |
 | [<img src="social/points.png" width="380" alt="Points social card">](social/points.png)<br>[social/points.png](social/points.png) (`LR-16`) · [Settings](https://github.com/Lamproom/points/settings) | [<img src="social/lineside.png" width="380" alt="Lineside social card">](social/lineside.png)<br>[social/lineside.png](social/lineside.png) (`LR-17`) · [Settings](https://github.com/Lamproom/lineside/settings) |
 | [<img src="social/concourse.png" width="380" alt="Concourse social card">](social/concourse.png)<br>[social/concourse.png](social/concourse.png) (`LR-18`) · [Settings](https://github.com/Lamproom/concourse/settings) | [<img src="social/gantry.png" width="380" alt="Gantry social card">](social/gantry.png)<br>[social/gantry.png](social/gantry.png) (`LR-19`) · [Settings](https://github.com/Lamproom/gantry/settings) |
+| [<img src="social/depot.png" width="380" alt="Depot social card">](social/depot.png)<br>[social/depot.png](social/depot.png) (`LR-20`) · [Settings](https://github.com/Lamproom/depot/settings) | |
 
 ## Drop-In GitHub Templates
 
@@ -95,7 +98,7 @@ GitHub's REST API does not expose social preview uploads. Upload each image manu
 
 ### App README Compact Lockup (Above `docs/assets/hero.svg`)
 
-Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `credential-broker`, `tablet`, `logbook`, `layover`, `daypress`, `tender`, `timetable`, `tannoy`, `telegraph`, `coupler`, `points`, `lineside`, `concourse`, and `gantry`:
+Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `credential-broker`, `tablet`, `logbook`, `layover`, `daypress`, `tender`, `timetable`, `tannoy`, `telegraph`, `coupler`, `points`, `lineside`, `concourse`, `gantry`, and `depot`:
 
 ```html
 <p align="center">
@@ -110,7 +113,7 @@ Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `cr
 ## Repository Contents
 
 - [BRAND.md](BRAND.md): brand guidelines, color parity rules, typography, and badge conventions.
-- [catalog.json](catalog.json): metadata and lamp index table for `LR-00` through `LR-18`.
+- [catalog.json](catalog.json): metadata and lamp index table for `LR-00` through `LR-20`.
 - [tokens/](tokens): shared `palette.json` and `palette.css` variables.
 - [fonts/](fonts): self-hosted `IBM Plex Sans` and `IBM Plex Mono` (`woff2`, SIL OFL 1.1).
 - [marks/](marks), [lockups/](lockups), [headers/](headers), [social/](social): generated vector and raster assets.

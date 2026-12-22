@@ -301,6 +301,21 @@
       "bars": ["#88c0d0", "#ebcb8b", "#a3be8c"],
       "glow": "#88c0d0",
       "hasMark": true
+    },
+    {
+      "code": "LR-20",
+      "slug": "depot",
+      "name": "Depot",
+      "repo": "github.com/Lamproom/depot",
+      "lockupSub": "SUITE CLI · DOCTOR · THEMES",
+      "headerSub": "One CLI for the whole suite: parallel doctor, status, live themes and setup.",
+      "socialSub": "One CLI for the whole suite: parallel doctor, status, live themes and setup.",
+      "tech": "RUST · LINUX · MACOS · WINDOWS",
+      "lampIndex": null,
+      "lampColor": null,
+      "bars": ["#88c0d0", "#a3be8c", "#ebcb8b", "#d08770"],
+      "glow": "#88c0d0",
+      "hasMark": true
     }
   ]
 }

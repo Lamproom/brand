@@ -476,6 +476,32 @@ def build_gantry_parts(prefix: str = "gantry", mono: bool = False) -> tuple[str,
     return "", body
 
 
+def build_depot_parts(prefix: str = "depot", mono: bool = False) -> tuple[str, str]:
+    # Suite CLI workbench console: three health lamps in the top bezel, bold
+    # prompt chevron + cursor, and a 4-theme palette rail on the right.
+    def c(color: str) -> str:
+        return "#ffffff" if mono else color
+
+    chassis_fill = "none" if mono else "#15171a"
+    chassis_stroke = "#ffffff" if mono else "#4c566a"
+    chassis_sw = "4.5" if mono else "4"
+    body = "\n".join([
+        f'  {TILE_MONO if mono else TILE_COLOR}',
+        f'  <rect x="20" y="24" width="88" height="80" rx="12" fill="{chassis_fill}" stroke="{chassis_stroke}" stroke-width="{chassis_sw}"/>',
+        f'  <line x1="20" y1="44" x2="108" y2="44" stroke="{chassis_stroke}" stroke-width="3.5"/>',
+        f'  <circle cx="34" cy="34" r="4.5" fill="{c("#a3be8c")}"/>',
+        f'  <circle cx="48" cy="34" r="4.5" fill="{c("#ebcb8b")}"/>',
+        f'  <circle cx="62" cy="34" r="4.5" fill="{c("#88c0d0")}"/>',
+        f'  <path d="M34 58 L50 72 L34 86" fill="none" stroke="{c("#88c0d0")}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>',
+        f'  <line x1="56" y1="86" x2="74" y2="86" stroke="{c("#d8dee9")}" stroke-width="8" stroke-linecap="round"/>',
+        f'  <rect x="86" y="52" width="12" height="8" rx="3" fill="{c("#88c0d0")}"/>',
+        f'  <rect x="86" y="63" width="12" height="8" rx="3" fill="{c("#ebcb8b")}"/>',
+        f'  <rect x="86" y="74" width="12" height="8" rx="3" fill="{c("#d08770")}"/>',
+        f'  <rect x="86" y="85" width="12" height="8" rx="3" fill="{c("#b48ead")}"/>',
+    ])
+    return "", body
+
+
 BUILDERS = {
     "lamproom": build_lamproom_parts,
     "roundhouse": build_roundhouse_parts,
@@ -496,6 +522,7 @@ BUILDERS = {
     "lineside": build_lineside_parts,
     "concourse": build_concourse_parts,
     "gantry": build_gantry_parts,
+    "depot": build_depot_parts,
 }
 
 
@@ -775,7 +802,7 @@ def render_mini_bar(entry: dict) -> str:
     slug = entry["slug"]
     dots: list[str] = []
     for i in range(len(suite_colors)):
-        if idx is None and slug in ("lamproom", "brand", "gantry"):
+        if idx is None and slug in ("lamproom", "brand", "gantry", "depot"):
             c = suite_colors[i]
             dots.append(f'<span class="dot" style="background:{c};box-shadow:0 0 10px {hex_to_rgba(c, 0.45)}"></span>')
         elif idx == i:
@@ -823,6 +850,7 @@ def build_headers_and_social(entries: list[dict], canonical_parts: dict[str, tup
         "tender", "timetable", "tannoy", "bar-anchor", "telegraph", "coupler", "points", "lineside",
         "concourse",
         "gantry",
+        "depot",
     ]
 
     for entry in entries:

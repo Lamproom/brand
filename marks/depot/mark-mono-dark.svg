@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <mask id="depot-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect x="0" y="0" width="128" height="128" fill="#000000"/>
+  <rect x="7" y="7" width="114" height="114" rx="28" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <rect x="20" y="24" width="88" height="80" rx="12" fill="none" stroke="#ffffff" stroke-width="4.5"/>
+  <line x1="20" y1="44" x2="108" y2="44" stroke="#ffffff" stroke-width="3.5"/>
+  <circle cx="34" cy="34" r="4.5" fill="#ffffff"/>
+  <circle cx="48" cy="34" r="4.5" fill="#ffffff"/>
+  <circle cx="62" cy="34" r="4.5" fill="#ffffff"/>
+  <path d="M34 58 L50 72 L34 86" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="56" y1="86" x2="74" y2="86" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <rect x="86" y="52" width="12" height="8" rx="3" fill="#ffffff"/>
+  <rect x="86" y="63" width="12" height="8" rx="3" fill="#ffffff"/>
+  <rect x="86" y="74" width="12" height="8" rx="3" fill="#ffffff"/>
+  <rect x="86" y="85" width="12" height="8" rx="3" fill="#ffffff"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" fill="#2e3440" mask="url(#depot-mask)"/>
+</svg>
