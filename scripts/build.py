@@ -502,6 +502,30 @@ def build_depot_parts(prefix: str = "depot", mono: bool = False) -> tuple[str, s
     return "", body
 
 
+def build_herokit_parts(prefix: str = "herokit", mono: bool = False) -> tuple[str, str]:
+    # 16:9 storyboard viewport frame with a frost bar strip on top, miniature
+    # anchored drawer card, and amber play triangle.
+    def c(color: str) -> str:
+        return "#ffffff" if mono else color
+
+    frame_fill = "none" if mono else "#15171a"
+    frame_stroke = "#ffffff" if mono else "#4c566a"
+    sw = "4.5" if mono else "4"
+    body = "\n".join([
+        f'  {TILE_MONO if mono else TILE_COLOR}',
+        f'  <rect x="18" y="28" width="92" height="72" rx="10" fill="{frame_fill}" stroke="{frame_stroke}" stroke-width="{sw}"/>',
+        f'  <rect x="24" y="34" width="80" height="12" rx="6" fill="{c("#2a2d32") if not mono else "none"}" stroke="{c("#88c0d0")}" stroke-width="2.5"/>',
+        f'  <circle cx="34" cy="40" r="3" fill="{c("#a3be8c")}"/>',
+        f'  <circle cx="44" cy="40" r="3" fill="{c("#ebcb8b")}"/>',
+        f'  <circle cx="54" cy="40" r="3" fill="{c("#88c0d0")}"/>',
+        f'  <rect x="26" y="54" width="38" height="36" rx="6" fill="{c("#1e2024") if not mono else "none"}" stroke="{c("#d8dee9")}" stroke-width="3"/>',
+        f'  <rect x="32" y="61" width="26" height="6" rx="2" fill="{c("#88c0d0")}"/>',
+        f'  <rect x="32" y="72" width="18" height="6" rx="2" fill="{c("#4c566a")}"/>',
+        f'  <polygon points="75,56 75,88 99,72" fill="{c("#ebcb8b")}" stroke="{c("#ebcb8b")}" stroke-width="2" stroke-linejoin="round"/>',
+    ])
+    return "", body
+
+
 BUILDERS = {
     "lamproom": build_lamproom_parts,
     "roundhouse": build_roundhouse_parts,
@@ -523,6 +547,7 @@ BUILDERS = {
     "concourse": build_concourse_parts,
     "gantry": build_gantry_parts,
     "depot": build_depot_parts,
+    "herokit": build_herokit_parts,
 }
 
 
@@ -851,6 +876,7 @@ def build_headers_and_social(entries: list[dict], canonical_parts: dict[str, tup
         "concourse",
         "gantry",
         "depot",
+        "herokit",
     ]
 
     for entry in entries:
@@ -978,7 +1004,7 @@ html, body {{
         if slug == "brand":
             soc_visual = (
                 '<div class="suite-wall">'
-                + "".join(inline_mark(s, canonical_parts, f"soc-brand-{i}", 80) for i, s in enumerate(suite_app_slugs))
+                + "".join(inline_mark(s, canonical_parts, f"soc-brand-{i}", 58) for i, s in enumerate(suite_app_slugs))
                 + "</div>"
             )
         else:
@@ -1120,8 +1146,8 @@ html, body {{
 }}
 .suite-wall {{
   display: grid;
-  grid-template-columns: repeat(5, 80px);
-  gap: 13px;
+  grid-template-columns: repeat(7, 58px);
+  gap: 10px;
 }}
 </style></head>
 <body>

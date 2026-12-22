@@ -1,6 +1,6 @@
 # Lamproom Brand Guide
 
-**Lamproom** (`LR-00`) is the suite of Arch + Hyprland bar lamps, Layer-Shell drawers, and companion tools hosted at `github.com/Lamproom`. Every app places one quiet indicator lamp in your bar and opens a matching drawer out of that icon when clicked. `Lamproom/brand` (`LR-13`) holds the canonical marks, pure-path lockups, README headers, social preview cards, color tokens, and self-hosted fonts so all 20 repositories share one visual system.
+**Lamproom** (`LR-00`) is the suite of Arch + Hyprland bar lamps, Layer-Shell drawers, and companion tools hosted at `github.com/Lamproom`. Every app places one quiet indicator lamp in your bar and opens a matching drawer out of that icon when clicked. `Lamproom/brand` (`LR-13`) holds the canonical marks, pure-path lockups, README headers, social preview cards, color tokens, and self-hosted fonts so all 21 repositories share one visual system.
 
 The aesthetic comes from railway signal lamps and frosted bar pills on a dark Nord workbench: `#15171a` well ground, `#1b1d20` pill housings, `#4c566a` steel bezels, and crisp WCAG-tested signal colors (`#88c0d0` frost, `#a3be8c` go, `#ebcb8b` caution, `#d08770` burn, `#bf616a` / `#ea858e` stop, and `#b48ead` violet).
 
@@ -30,6 +30,7 @@ The organization uses the circular **Fresnel Bullseye** emblem (`LR-00`). Each p
 | `LR-18` | Concourse | `concourse` | [marks/concourse/mark.svg](marks/concourse/mark.svg) | Station hall: solid snow roof over three doorways in frost, amber and violet |
 | `LR-19` | Gantry | `gantry` | [marks/gantry/mark.svg](marks/gantry/mark.svg) | Signal gantry: snow bridge holding frost, amber and sage signal pods |
 | `LR-20` | Depot | `depot` | [marks/depot/mark.svg](marks/depot/mark.svg) | Workbench console: three health lamps, frost prompt chevron and 4-theme rail |
+| `LR-21` | Herokit | `herokit` | [marks/herokit/mark.svg](marks/herokit/mark.svg) | Storyboard frame: bar strip, miniature drawer card and amber play triangle |
 
 Each folder under [marks/](marks) contains:
 
@@ -70,7 +71,7 @@ Tokens live in [tokens/palette.json](tokens/palette.json) and [tokens/palette.cs
 Two self-hosted SIL OFL 1.1 families live in [fonts/](fonts):
 
 - **IBM Plex Sans** (`400`, `400 italic`, `500`, `600`): titles, wordmarks, and UI descriptions.
-- **IBM Plex Mono** (`400`): catalog tags (`LR-00` through `LR-20`), repo paths, and telemetry metadata.
+- **IBM Plex Mono** (`400`): catalog tags (`LR-00` through `LR-21`), repo paths, and telemetry metadata.
 
 Local Arch configs use PragmataPro, which is proprietary and must not be committed to public repos.
 

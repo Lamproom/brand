@@ -316,6 +316,21 @@
       "bars": ["#88c0d0", "#a3be8c", "#ebcb8b", "#d08770"],
       "glow": "#88c0d0",
       "hasMark": true
+    },
+    {
+      "code": "LR-21",
+      "slug": "herokit",
+      "name": "Herokit",
+      "repo": "github.com/Lamproom/herokit",
+      "lockupSub": "BAR & DRAWER SVG HERO KIT",
+      "headerSub": "Shared bar, drawer and camera SVG animation kit behind every README hero.",
+      "socialSub": "Shared bar, drawer and camera SVG animation kit behind every README hero.",
+      "tech": "PYTHON · SVG · FONTTOOLS",
+      "lampIndex": null,
+      "lampColor": null,
+      "bars": ["#88c0d0", "#ebcb8b", "#a3be8c", "#b48ead"],
+      "glow": "#ebcb8b",
+      "hasMark": true
     }
   ]
 }
