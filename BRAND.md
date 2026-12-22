@@ -28,6 +28,7 @@ The organization uses the circular **Fresnel Bullseye** emblem (`LR-00`). Each p
 | `LR-16` | Points | `points` | [marks/points/mark.svg](marks/points/mark.svg) | Set of points: frost diverging road, steel straight and amber lamp |
 | `LR-17` | Lineside | `lineside` | [marks/lineside/mark.svg](marks/lineside/mark.svg) | Viewfinder: frost crop corners, amber lamp and frost rail |
 | `LR-18` | Concourse | `concourse` | [marks/concourse/mark.svg](marks/concourse/mark.svg) | Station hall: solid snow roof over three doorways in frost, amber and violet |
+| `LR-19` | Gantry | `gantry` | [marks/gantry/mark.svg](marks/gantry/mark.svg) | Signal gantry: snow bridge holding frost, amber and sage signal pods |
 
 Each folder under [marks/](marks) contains:
 
@@ -68,13 +69,13 @@ Tokens live in [tokens/palette.json](tokens/palette.json) and [tokens/palette.cs
 Two self-hosted SIL OFL 1.1 families live in [fonts/](fonts):
 
 - **IBM Plex Sans** (`400`, `400 italic`, `500`, `600`): titles, wordmarks, and UI descriptions.
-- **IBM Plex Mono** (`400`): catalog tags (`LR-00` through `LR-18`), repo paths, and telemetry metadata.
+- **IBM Plex Mono** (`400`): catalog tags (`LR-00` through `LR-19`), repo paths, and telemetry metadata.
 
 Local Arch configs use PragmataPro, which is proprietary and must not be committed to public repos.
 
 ## README & Desktop Conventions
 
-- **App READMEs (`LR-01`..`LR-11`, `LR-14`..`LR-18`):** Keep each app's animated `docs/assets/hero.svg` directly below a compact centered `<picture>` wordmark lockup (`lockups/<slug>-{dark,light}.svg`, height `48`) so the animated Waybar demo stays above the fold.
+- **App READMEs (`LR-01`..`LR-11`, `LR-14`..`LR-19`):** Keep each app's animated `docs/assets/hero.svg` directly below a compact centered `<picture>` wordmark lockup (`lockups/<slug>-{dark,light}.svg`, height `48`) so the animated Waybar demo stays above the fold.
 - **Suite & library READMEs (`.github`, `bar-anchor`, `brand`):** Use full-width `1200x280` `headers/<slug>-{dark,light}.png` `<picture>` banners.
 - **Standard `shields.io` badge colors:** CI workflow badge, Release (`88c0d0`), AUR `lamproom-<slug>-bin` (`88c0d0`), pre-1.0 status (`ebcb8b`), Platforms (`a3be8c`), and MIT License (`b48ead`).
 - **AUR & Desktop `.desktop` icons:** Install `marks/<slug>/mark.svg` to `/usr/share/icons/hicolor/scalable/apps/lamproom-<slug>.svg` alongside `icon-256.png` / `icon-64.png`, and `favicon.ico` for Windows/tray builds.

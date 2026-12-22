@@ -452,6 +452,30 @@ def build_concourse_parts(prefix: str = "concourse", mono: bool = False) -> tupl
     return "", body
 
 
+def build_gantry_parts(prefix: str = "gantry", mono: bool = False) -> tuple[str, str]:
+    # Railway signal gantry truss: steel masts and girder holding three hanging
+    # signal pods (frost, amber, sage) snapped to multiples of 8 for 16px legibility.
+    def c(color: str) -> str:
+        return "#ffffff" if mono else color
+
+    body = "\n".join([
+        f"  {TILE_MONO if mono else TILE_COLOR}",
+        f'  <rect x="20" y="32" width="12" height="72" rx="4" fill="{c("#4c566a")}"/>',
+        f'  <rect x="96" y="32" width="12" height="72" rx="4" fill="{c("#4c566a")}"/>',
+        f'  <rect x="16" y="32" width="96" height="14" rx="5" fill="{c("#d8dee9")}"/>',
+        f'  <line x1="40" y1="46" x2="40" y2="62" stroke="{c("#88c0d0")}" stroke-width="4" stroke-linecap="round"/>',
+        f'  <line x1="64" y1="46" x2="64" y2="62" stroke="{c("#ebcb8b")}" stroke-width="4" stroke-linecap="round"/>',
+        f'  <line x1="88" y1="46" x2="88" y2="62" stroke="{c("#a3be8c")}" stroke-width="4" stroke-linecap="round"/>',
+        f'  <rect x="28" y="60" width="24" height="30" rx="12" fill="{c("#15171a") if not mono else "#000000"}" stroke="{c("#4c566a")}" stroke-width="3"/>',
+        f'  <rect x="52" y="60" width="24" height="30" rx="12" fill="{c("#15171a") if not mono else "#000000"}" stroke="{c("#4c566a")}" stroke-width="3"/>',
+        f'  <rect x="76" y="60" width="24" height="30" rx="12" fill="{c("#15171a") if not mono else "#000000"}" stroke="{c("#4c566a")}" stroke-width="3"/>',
+        f'  <circle cx="40" cy="75" r="7" fill="{c("#88c0d0")}"/>',
+        f'  <circle cx="64" cy="75" r="7" fill="{c("#ebcb8b")}"/>',
+        f'  <circle cx="88" cy="75" r="7" fill="{c("#a3be8c")}"/>',
+    ])
+    return "", body
+
+
 BUILDERS = {
     "lamproom": build_lamproom_parts,
     "roundhouse": build_roundhouse_parts,
@@ -471,6 +495,7 @@ BUILDERS = {
     "points": build_points_parts,
     "lineside": build_lineside_parts,
     "concourse": build_concourse_parts,
+    "gantry": build_gantry_parts,
 }
 
 
@@ -750,7 +775,7 @@ def render_mini_bar(entry: dict) -> str:
     slug = entry["slug"]
     dots: list[str] = []
     for i in range(len(suite_colors)):
-        if idx is None and slug in ("lamproom", "brand"):
+        if idx is None and slug in ("lamproom", "brand", "gantry"):
             c = suite_colors[i]
             dots.append(f'<span class="dot" style="background:{c};box-shadow:0 0 10px {hex_to_rgba(c, 0.45)}"></span>')
         elif idx == i:
@@ -759,7 +784,7 @@ def render_mini_bar(entry: dict) -> str:
         else:
             dots.append('<span class="dot dot-dim"></span>')
 
-    pill_cls = "mini-bar mini-bar-anchor" if slug == "bar-anchor" else "mini-bar"
+    pill_cls = "mini-bar mini-bar-anchor" if slug in ("bar-anchor", "gantry") else "mini-bar"
     anchor_tick = '<span class="anchor-arrow"></span>' if slug == "bar-anchor" else ""
     return f'<div class="bar-wrap"><div class="{pill_cls}">{"".join(dots)}</div>{anchor_tick}</div>'
 
@@ -797,6 +822,7 @@ def build_headers_and_social(entries: list[dict], canonical_parts: dict[str, tup
         "tablet", "logbook", "layover", "daypress",
         "tender", "timetable", "tannoy", "bar-anchor", "telegraph", "coupler", "points", "lineside",
         "concourse",
+        "gantry",
     ]
 
     for entry in entries:

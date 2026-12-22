@@ -286,6 +286,21 @@
       "bars": ["#88c0d0", "#ebcb8b", "#b48ead"],
       "glow": "#ebcb8b",
       "hasMark": true
+    },
+    {
+      "code": "LR-19",
+      "slug": "gantry",
+      "name": "Gantry",
+      "repo": "github.com/Lamproom/gantry",
+      "lockupSub": "WAYLAND BAR HOST",
+      "headerSub": "One native GTK4 bar built for every Lamproom lamp.",
+      "socialSub": "One native GTK4 bar built for every Lamproom lamp.",
+      "tech": "RUST · GTK4 · WAYLAND",
+      "lampIndex": null,
+      "lampColor": null,
+      "bars": ["#88c0d0", "#ebcb8b", "#a3be8c"],
+      "glow": "#88c0d0",
+      "hasMark": true
     }
   ]
 }
