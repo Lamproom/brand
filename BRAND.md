@@ -79,8 +79,8 @@ Local Arch configs use PragmataPro, which is proprietary and must not be committ
 
 - **App READMEs (`LR-01`..`LR-11`, `LR-14`..`LR-20`):** Keep each app's animated `docs/assets/hero.svg` directly below a compact centered `<picture>` wordmark lockup (`lockups/<slug>-{dark,light}.svg`, height `48`) so the animated bar demo stays above the fold.
 - **Suite & library READMEs (`.github`, `bar-anchor`, `brand`):** Use full-width `1200x280` `headers/<slug>-{dark,light}.png` `<picture>` banners.
-- **Standard `shields.io` badge colors:** CI workflow badge, Release (`88c0d0`), AUR `lamproom-<slug>-bin` (`88c0d0`), pre-1.0 status (`ebcb8b`), Platforms (`a3be8c`), and MIT License (`b48ead`).
-- **AUR & Desktop `.desktop` icons:** Install `marks/<slug>/mark.svg` to `/usr/share/icons/hicolor/scalable/apps/lamproom-<slug>.svg` alongside `icon-256.png` / `icon-64.png`, and `favicon.ico` for Windows/tray builds.
+- **Standard `shields.io` badge colors:** CI workflow badge, Release (`88c0d0`), pre-1.0 status (`ebcb8b`), Platforms (`a3be8c`), and MIT License (`b48ead`).
+- **Package & Desktop `.desktop` icons:** Install `marks/<slug>/mark.svg` to `/usr/share/icons/hicolor/scalable/apps/lamproom-<slug>.svg` alongside `icon-256.png` / `icon-64.png`, and `favicon.ico` for Windows/tray builds.
 
 ## Rebuilding and Checking
 
