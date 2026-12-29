@@ -847,7 +847,7 @@ def render_mini_bar(entry: dict) -> str:
     suite_colors = [
         "#a3be8c", "#ebcb8b", "#ebcb8b", "#88c0d0", "#88c0d0",
         "#bf616a", "#88c0d0", "#a3be8c", "#d08770", "#b48ead", "#88c0d0",
-        "#88c0d0", "#a3be8c", "#88c0d0", "#88c0d0", "#a3be8c",
+        "#88c0d0", "#a3be8c", "#88c0d0", "#88c0d0", "#a3be8c", "#88c0d0",
     ]
     idx = entry.get("lampIndex")
     slug = entry["slug"]

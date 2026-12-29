@@ -341,7 +341,7 @@
       "headerSub": "Wayland file manager, atomic transfer queue and FileChooser portal.",
       "socialSub": "Wayland file manager, atomic transfer queue and FileChooser portal.",
       "tech": "RUST · GTK4 · WAYLAND",
-      "lampIndex": 0,
+      "lampIndex": 16,
       "lampColor": "#88c0d0",
       "bars": ["#88c0d0", "#ebcb8b", "#a3be8c", "#ea858e"],
       "glow": "#88c0d0",

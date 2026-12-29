@@ -35,6 +35,7 @@ Everything is generated deterministically in Python and checked into `main` read
 | **Gantry** | `LR-19` | [<img src="marks/gantry/mark.svg" width="44" alt="Gantry mark">](marks/gantry/mark.svg) | [<img src="marks/gantry/mark-mono-light.svg" width="44" alt="Gantry mono light">](marks/gantry/mark-mono-light.svg) | [<img src="marks/gantry/mark-mono-dark.svg" width="44" alt="Gantry mono dark">](marks/gantry/mark-mono-dark.svg) | [<img src="marks/gantry/avatar-512.png" width="44" alt="Gantry avatar">](marks/gantry/avatar-512.png) |
 | **Depot** | `LR-20` | [<img src="marks/depot/mark.svg" width="44" alt="Depot mark">](marks/depot/mark.svg) | [<img src="marks/depot/mark-mono-light.svg" width="44" alt="Depot mono light">](marks/depot/mark-mono-light.svg) | [<img src="marks/depot/mark-mono-dark.svg" width="44" alt="Depot mono dark">](marks/depot/mark-mono-dark.svg) | [<img src="marks/depot/avatar-512.png" width="44" alt="Depot avatar">](marks/depot/avatar-512.png) |
 | **Herokit** | `LR-21` | [<img src="marks/herokit/mark.svg" width="44" alt="Herokit mark">](marks/herokit/mark.svg) | [<img src="marks/herokit/mark-mono-light.svg" width="44" alt="Herokit mono light">](marks/herokit/mark-mono-light.svg) | [<img src="marks/herokit/mark-mono-dark.svg" width="44" alt="Herokit mono dark">](marks/herokit/mark-mono-dark.svg) | [<img src="marks/herokit/avatar-512.png" width="44" alt="Herokit avatar">](marks/herokit/avatar-512.png) |
+| **Freight** | `LR-22` | [<img src="marks/freight/mark.svg" width="44" alt="Freight mark">](marks/freight/mark.svg) | [<img src="marks/freight/mark-mono-light.svg" width="44" alt="Freight mono light">](marks/freight/mark-mono-light.svg) | [<img src="marks/freight/mark-mono-dark.svg" width="44" alt="Freight mono dark">](marks/freight/mark-mono-dark.svg) | [<img src="marks/freight/avatar-512.png" width="44" alt="Freight avatar">](marks/freight/avatar-512.png) |
 
 Each mark folder also includes transparent `icon-256.png`, `icon-64.png`, and multi-size `favicon.ico`.
 
@@ -65,6 +66,7 @@ All lockups in `lockups/` are `640x120` SVGs (plus `1280x240` transparent PNG ex
 | **Gantry** (`LR-19`) | [<img src="lockups/gantry-dark.svg" width="300" alt="Gantry dark lockup">](lockups/gantry-dark.svg) | [<img src="lockups/gantry-light.svg" width="300" alt="Gantry light lockup">](lockups/gantry-light.svg) |
 | **Depot** (`LR-20`) | [<img src="lockups/depot-dark.svg" width="300" alt="Depot dark lockup">](lockups/depot-dark.svg) | [<img src="lockups/depot-light.svg" width="300" alt="Depot light lockup">](lockups/depot-light.svg) |
 | **Herokit** (`LR-21`) | [<img src="lockups/herokit-dark.svg" width="300" alt="Herokit dark lockup">](lockups/herokit-dark.svg) | [<img src="lockups/herokit-light.svg" width="300" alt="Herokit light lockup">](lockups/herokit-light.svg) |
+| **Freight** (`LR-22`) | [<img src="lockups/freight-dark.svg" width="300" alt="Freight dark lockup">](lockups/freight-dark.svg) | [<img src="lockups/freight-light.svg" width="300" alt="Freight light lockup">](lockups/freight-light.svg) |
 
 ## Social Preview Cards (`1280x640`)
 
@@ -83,6 +85,7 @@ GitHub's REST API does not expose social preview uploads. Upload each image manu
 | [<img src="social/points.png" width="380" alt="Points social card">](social/points.png)<br>[social/points.png](social/points.png) (`LR-16`) · [Settings](https://github.com/Lamproom/points/settings) | [<img src="social/lineside.png" width="380" alt="Lineside social card">](social/lineside.png)<br>[social/lineside.png](social/lineside.png) (`LR-17`) · [Settings](https://github.com/Lamproom/lineside/settings) |
 | [<img src="social/concourse.png" width="380" alt="Concourse social card">](social/concourse.png)<br>[social/concourse.png](social/concourse.png) (`LR-18`) · [Settings](https://github.com/Lamproom/concourse/settings) | [<img src="social/gantry.png" width="380" alt="Gantry social card">](social/gantry.png)<br>[social/gantry.png](social/gantry.png) (`LR-19`) · [Settings](https://github.com/Lamproom/gantry/settings) |
 | [<img src="social/depot.png" width="380" alt="Depot social card">](social/depot.png)<br>[social/depot.png](social/depot.png) (`LR-20`) · [Settings](https://github.com/Lamproom/depot/settings) | [<img src="social/herokit.png" width="380" alt="Herokit social card">](social/herokit.png)<br>[social/herokit.png](social/herokit.png) (`LR-21`) · [Settings](https://github.com/Lamproom/herokit/settings) |
+| [<img src="social/freight.png" width="380" alt="Freight social card">](social/freight.png)<br>[social/freight.png](social/freight.png) (`LR-22`) · [Settings](https://github.com/Lamproom/freight/settings) | |
 
 ## Drop-In GitHub Templates
 
@@ -100,7 +103,7 @@ GitHub's REST API does not expose social preview uploads. Upload each image manu
 
 ### App README Compact Lockup (Above `docs/assets/hero.svg`)
 
-Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `credential-broker`, `tablet`, `logbook`, `layover`, `daypress`, `tender`, `timetable`, `tannoy`, `telegraph`, `coupler`, `points`, `lineside`, `concourse`, `gantry`, and `depot`:
+Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `credential-broker`, `tablet`, `logbook`, `layover`, `daypress`, `tender`, `timetable`, `tannoy`, `telegraph`, `coupler`, `points`, `lineside`, `concourse`, `gantry`, `depot`, and `freight`:
 
 ```html
 <p align="center">
@@ -115,7 +118,7 @@ Replace `<slug>` and `<App Name>` for `roundhouse`, `switchyard`, `waybill`, `cr
 ## Repository Contents
 
 - [BRAND.md](BRAND.md): brand guidelines, color parity rules, typography, and badge conventions.
-- [catalog.json](catalog.json): metadata and lamp index table for `LR-00` through `LR-21`.
+- [catalog.json](catalog.json): metadata and lamp index table for `LR-00` through `LR-22`.
 - [tokens/](tokens): shared `palette.json` and `palette.css` variables.
 - [fonts/](fonts): self-hosted `IBM Plex Sans` and `IBM Plex Mono` (`woff2`, SIL OFL 1.1).
 - [marks/](marks), [lockups/](lockups), [headers/](headers), [social/](social): generated vector and raster assets.
