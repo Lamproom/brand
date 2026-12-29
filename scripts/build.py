@@ -526,6 +526,31 @@ def build_herokit_parts(prefix: str = "herokit", mono: bool = False) -> tuple[st
     return "", body
 
 
+def build_freight_parts(prefix: str = "freight", mono: bool = False) -> tuple[str, str]:
+    # Ribbed freight boxcar with frost sliding door, amber seal pip, and steel bogie wheels.
+    def c(color: str) -> str:
+        return "#ffffff" if mono else color
+
+    car_fill = "none" if mono else "#15171a"
+    car_stroke = "#ffffff" if mono else "#4c566a"
+    rib_col = "#ffffff" if mono else "#2a2d32"
+    sw = "4.5" if mono else "4"
+    body = "\n".join([
+        f'  {TILE_MONO if mono else TILE_COLOR}',
+        f'  <rect x="18" y="34" width="92" height="50" rx="8" fill="{car_fill}" stroke="{car_stroke}" stroke-width="{sw}"/>',
+        f'  <line x1="32" y1="38" x2="32" y2="80" stroke="{rib_col}" stroke-width="3.5"/>',
+        f'  <line x1="42" y1="38" x2="42" y2="80" stroke="{rib_col}" stroke-width="3.5"/>',
+        f'  <line x1="86" y1="38" x2="86" y2="80" stroke="{rib_col}" stroke-width="3.5"/>',
+        f'  <line x1="96" y1="38" x2="96" y2="80" stroke="{rib_col}" stroke-width="3.5"/>',
+        f'  <rect x="49" y="39" width="30" height="40" rx="4" fill="{c("#88c0d0") if not mono else "none"}" stroke="{c("#88c0d0")}" stroke-width="3"/>',
+        f'  <circle cx="71" cy="60" r="4" fill="{c("#ebcb8b")}"/>',
+        f'  <line x1="22" y1="88" x2="106" y2="88" stroke="{c("#d8dee9")}" stroke-width="4" stroke-linecap="round"/>',
+        f'  <circle cx="38" cy="95" r="7" fill="{car_fill}" stroke="{c("#d8dee9")}" stroke-width="3.5"/>',
+        f'  <circle cx="90" cy="95" r="7" fill="{car_fill}" stroke="{c("#d8dee9")}" stroke-width="3.5"/>',
+    ])
+    return "", body
+
+
 BUILDERS = {
     "lamproom": build_lamproom_parts,
     "roundhouse": build_roundhouse_parts,
@@ -548,6 +573,7 @@ BUILDERS = {
     "gantry": build_gantry_parts,
     "depot": build_depot_parts,
     "herokit": build_herokit_parts,
+    "freight": build_freight_parts,
 }
 
 
@@ -877,6 +903,7 @@ def build_headers_and_social(entries: list[dict], canonical_parts: dict[str, tup
         "gantry",
         "depot",
         "herokit",
+        "freight",
     ]
 
     for entry in entries:

@@ -331,6 +331,21 @@
       "bars": ["#88c0d0", "#ebcb8b", "#a3be8c", "#b48ead"],
       "glow": "#ebcb8b",
       "hasMark": true
+    },
+    {
+      "code": "LR-22",
+      "slug": "freight",
+      "name": "Freight",
+      "repo": "github.com/Lamproom/freight",
+      "lockupSub": "FILES · TRANSFERS · PORTAL",
+      "headerSub": "Wayland file manager, atomic transfer queue and FileChooser portal.",
+      "socialSub": "Wayland file manager, atomic transfer queue and FileChooser portal.",
+      "tech": "RUST · GTK4 · WAYLAND",
+      "lampIndex": 0,
+      "lampColor": "#88c0d0",
+      "bars": ["#88c0d0", "#ebcb8b", "#a3be8c", "#ea858e"],
+      "glow": "#88c0d0",
+      "hasMark": true
     }
   ]
 }
