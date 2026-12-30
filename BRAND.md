@@ -2,7 +2,7 @@
 
 **Lamproom** (`LR-00`) is the suite of Arch + Hyprland bar lamps, Layer-Shell drawers, and companion tools hosted at `github.com/Lamproom`. Every app places one quiet indicator lamp in your bar and opens a matching drawer out of that icon when clicked. `Lamproom/brand` (`LR-13`) holds the canonical marks, pure-path lockups, README headers, social preview cards, color tokens, and self-hosted fonts so all 22 repositories share one visual system.
 
-The aesthetic comes from railway signal lamps and frosted bar pills on a dark Nord workbench: `#15171a` well ground, `#1b1d20` pill housings, `#4c566a` steel bezels, and crisp WCAG-tested signal colors (`#88c0d0` frost, `#a3be8c` go, `#ebcb8b` caution, `#d08770` burn, `#bf616a` / `#ea858e` stop, and `#b48ead` violet).
+The aesthetic comes from railway signal lamps and frosted bar pills on a dark Nord workbench: `#15171a` well ground, `#1b1d20` pill housings, `#4c566a` steel bezels, and crisp WCAG-tested signal colors (`#88c0d0` frost, `#a3be8c` go, `#ebcb8b` caution, `#e29980` burn, `#bf616a` / `#ea858e` stop, and `#b48ead` violet).
 
 ## Marks and Clear Space
 
@@ -47,13 +47,14 @@ Placement rules:
 
 ## Color Tokens
 
-Tokens live in [tokens/palette.json](tokens/palette.json) and [tokens/palette.css](tokens/palette.css), locked in `scripts/check.py` to match `bar-anchor/src/palette.rs`.
+Tokens live in [tokens/palette.json](tokens/palette.json) and [tokens/palette.css](tokens/palette.css), locked in `scripts/check.py` to match `bar-anchor/src/palette.rs`. Runtime drawer, widget, and scaling rules live in [bar-anchor/docs/DESIGN-LANGUAGE.md](https://github.com/Lamproom/bar-anchor/blob/main/docs/DESIGN-LANGUAGE.md).
 
 | Role | Token | Hex | Contrast / Usage |
 | :--- | :--- | :--- | :--- |
 | Dark well | `--lr-well` | `#15171a` | Primary dark ground, sunk wells, and avatar matte |
 | Dark pill | `--lr-ink` | `#1b1d20` | Mark tile fill and dark button ink |
 | Panel surface | `--lr-panel` | `#1e2024` | Drawer surface (`rgba(30, 32, 36, 0.96)`) |
+| Rail surface | `--lr-rail` | `#181a1e` | Recessed chrome rail for wide boards, desktop windows, sidebars, and docks |
 | Tile surface | `--lr-tile` | `#2a2d32` | Cards, tabs, and raised bars |
 | Bezel / border | `--lr-bezel` / `--lr-border` | `#4c566a` / `#41464e` | Mark frames, dividers, and dim lamps |
 | Primary text | `--lr-bright` / `--lr-fg` | `#eceeed` / `#c5c8c6` | Headings and readable copy (`>= 4.5:1` on dark) |
@@ -63,7 +64,7 @@ Tokens live in [tokens/palette.json](tokens/palette.json) and [tokens/palette.cs
 | Frost / accent | `--lr-frost` | `#88c0d0` | Active tunnels, grants, audio, and release badges |
 | Go | `--lr-go` | `#a3be8c` | Healthy states, completed stops, and platform badges |
 | Caution | `--lr-caution` | `#ebcb8b` | Amber attention lamps, decisions, and pre-1.0 status |
-| Burn | `--lr-burn` | `#d08770` | Paid API spend (`Tender`) and stale states |
+| Burn | `--lr-burn` / `--lr-mark-burn` | `#e29980` / `#d08770` | `#e29980` for WCAG text; `#d08770` for icons/lamps (`Tender`, `Tablet` portal) |
 | Stop | `--lr-stop` / `--lr-mark-stop` | `#ea858e` / `#bf616a` | `#ea858e` for WCAG text; `#bf616a` for icons/lamps |
 | Violet | `--lr-violet` | `#b48ead` | Timetable ring and MIT license badges |
 

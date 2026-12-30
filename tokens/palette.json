@@ -7,6 +7,7 @@
       "ink": "#1b1d20",
       "panel": "#1e2024",
       "panelAlpha": 0.96,
+      "rail": "#181a1e",
       "menu": "#1f2226",
       "tile": "#2a2d32",
       "tileHover": "#33373d",
@@ -34,7 +35,8 @@
       "frost": "#88c0d0",
       "go": "#a3be8c",
       "caution": "#ebcb8b",
-      "burn": "#d08770",
+      "burn": "#e29980",
+      "markBurn": "#d08770",
       "stop": "#ea858e",
       "markStop": "#bf616a",
       "violet": "#b48ead"

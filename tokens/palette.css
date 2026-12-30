@@ -4,6 +4,7 @@
   --lr-ink: #1b1d20;
   --lr-panel: #1e2024;
   --lr-panel-rgba: rgba(30, 32, 36, 0.96);
+  --lr-rail: #181a1e;
   --lr-menu: #1f2226;
   --lr-tile: #2a2d32;
   --lr-tile-hover: #33373d;
@@ -29,7 +30,8 @@
   --lr-frost: #88c0d0;
   --lr-go: #a3be8c;
   --lr-caution: #ebcb8b;
-  --lr-burn: #d08770;
+  --lr-burn: #e29980;
+  --lr-mark-burn: #d08770;
   --lr-stop: #ea858e;
   --lr-mark-stop: #bf616a;
   --lr-violet: #b48ead;

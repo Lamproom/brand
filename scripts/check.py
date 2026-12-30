@@ -57,6 +57,7 @@ def check_palette_and_bar_anchor(errors: list[str]) -> None:
             ("dim", dark["dim"]),
             ("go", signal["go"]),
             ("caution", signal["caution"]),
+            ("burn", signal["burn"]),
             ("stop", signal["stop"]),
             ("frost", signal["frost"]),
         ]:
@@ -86,6 +87,7 @@ def check_palette_and_bar_anchor(errors: list[str]) -> None:
         rust_hex = {name: f"#{r}{g}{b}".lower() for name, r, g, b in matches}
         mapping = {
             "PANEL": dark["panel"],
+            "RAIL": dark["rail"],
             "BORDER": dark["border"],
             "TILE": dark["tile"],
             "TILE_HOVER": dark["tileHover"],
@@ -99,6 +101,7 @@ def check_palette_and_bar_anchor(errors: list[str]) -> None:
             "ACCENT": signal["accent"],
             "GO": signal["go"],
             "CAUTION": signal["caution"],
+            "BURN": signal["burn"],
             "STOP": signal["stop"],
             "FROST": signal["frost"],
             "VIOLET": signal["violet"],
