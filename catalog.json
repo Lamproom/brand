@@ -346,6 +346,21 @@
       "bars": ["#88c0d0", "#ebcb8b", "#a3be8c", "#ea858e"],
       "glow": "#88c0d0",
       "hasMark": true
+    },
+    {
+      "code": "LR-23",
+      "slug": "roadbed",
+      "name": "Roadbed",
+      "repo": "github.com/Lamproom/roadbed",
+      "lockupSub": "LAMPROOM WAYLAND COMPOSITOR",
+      "headerSub": "A Wayland compositor built for the Lamproom desk: siding, trust and motion.",
+      "socialSub": "A Wayland compositor built for the Lamproom desk: siding, trust and motion.",
+      "tech": "RUST · SMITHAY · WAYLAND",
+      "lampIndex": null,
+      "lampColor": null,
+      "bars": ["#88c0d0", "#a3be8c", "#ebcb8b", "#b48ead"],
+      "glow": "#88c0d0",
+      "hasMark": true
     }
   ]
 }

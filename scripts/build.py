@@ -551,6 +551,29 @@ def build_freight_parts(prefix: str = "freight", mono: bool = False) -> tuple[st
     return "", body
 
 
+def build_roadbed_parts(prefix: str = "roadbed", mono: bool = False) -> tuple[str, str]:
+    c = (lambda _: "#ffffff") if mono else (lambda hx: hx)
+    tile = TILE_MONO if mono else TILE_COLOR
+    fill_well = "none" if mono else "#15171a"
+    tie_col = c("#4c566a") if not mono else "#ffffff"
+    body = "\n".join([
+        f"  {tile}",
+        f'  <polygon points="18,104 34,64 94,64 110,104" fill="{fill_well}" stroke="{c("#4c566a")}" stroke-width="3" stroke-linejoin="round"/>',
+        f'  <line x1="34" y1="73" x2="94" y2="73" stroke="{tie_col}" stroke-width="4" stroke-linecap="round"/>',
+        f'  <line x1="29" y1="84" x2="99" y2="84" stroke="{tie_col}" stroke-width="4.5" stroke-linecap="round"/>',
+        f'  <line x1="24" y1="96" x2="104" y2="96" stroke="{tie_col}" stroke-width="5" stroke-linecap="round"/>',
+        f'  <line x1="46" y1="64" x2="32" y2="104" stroke="{c("#88c0d0")}" stroke-width="5.5" stroke-linecap="round"/>',
+        f'  <line x1="82" y1="64" x2="96" y2="104" stroke="{c("#88c0d0")}" stroke-width="5.5" stroke-linecap="round"/>',
+        f'  <rect x="24" y="24" width="80" height="34" rx="7" fill="{fill_well}" stroke="{c("#d8dee9")}" stroke-width="4"/>',
+        f'  <line x1="56" y1="24" x2="56" y2="58" stroke="{c("#88c0d0")}" stroke-width="3"/>',
+        f'  <line x1="84" y1="24" x2="84" y2="58" stroke="{tie_col}" stroke-width="3"/>',
+        f'  <circle cx="40" cy="41" r="6" fill="{c("#ebcb8b")}"/>',
+        f'  <circle cx="70" cy="41" r="4.5" fill="{c("#a3be8c")}"/>',
+        f'  <circle cx="94" cy="41" r="4" fill="{c("#88c0d0")}"/>',
+    ])
+    return "", body
+
+
 BUILDERS = {
     "lamproom": build_lamproom_parts,
     "roundhouse": build_roundhouse_parts,
@@ -574,6 +597,7 @@ BUILDERS = {
     "depot": build_depot_parts,
     "herokit": build_herokit_parts,
     "freight": build_freight_parts,
+    "roadbed": build_roadbed_parts,
 }
 
 
@@ -853,7 +877,7 @@ def render_mini_bar(entry: dict) -> str:
     slug = entry["slug"]
     dots: list[str] = []
     for i in range(len(suite_colors)):
-        if idx is None and slug in ("lamproom", "brand", "gantry", "depot"):
+        if idx is None and slug in ("lamproom", "brand", "gantry", "depot", "roadbed"):
             c = suite_colors[i]
             dots.append(f'<span class="dot" style="background:{c};box-shadow:0 0 10px {hex_to_rgba(c, 0.45)}"></span>')
         elif idx == i:
@@ -904,6 +928,7 @@ def build_headers_and_social(entries: list[dict], canonical_parts: dict[str, tup
         "depot",
         "herokit",
         "freight",
+        "roadbed",
     ]
 
     for entry in entries:
